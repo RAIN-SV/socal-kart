@@ -1,0 +1,756 @@
+{
+  "batch": 3,
+  "version": "1.0.0",
+  "date": "2026-11-05",
+  "palette": {
+    "navy": "#1F2E3A",
+    "edge": "#182D3A",
+    "cream": "#F4EFDF",
+    "white": "#FFFFFF",
+    "cyan": "#2FE0E6",
+    "yellow": "#FFD23F",
+    "coral": "#FF6B57",
+    "gold": "#E8B54B"
+  },
+  "assets": [
+    {
+      "id": "ui_hud_nameplate_normal",
+      "svg": "hud/ui_hud_nameplate_normal.svg",
+      "png": "hud/ui_hud_nameplate_normal@2x.png",
+      "logicalSize": [
+        160,
+        36
+      ],
+      "pixelSize": [
+        320,
+        72
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        24,
+        7,
+        112,
+        17
+      ],
+      "textColor": "#F4EFDF",
+      "anchor1x": [
+        80,
+        32
+      ],
+      "resize": "fixed canvas; ellipsize long names; tail must remain centered",
+      "note": "Self label is runtime localized text. No additional icons baked."
+    },
+    {
+      "id": "ui_hud_nameplate_self",
+      "svg": "hud/ui_hud_nameplate_self.svg",
+      "png": "hud/ui_hud_nameplate_self@2x.png",
+      "logicalSize": [
+        160,
+        36
+      ],
+      "pixelSize": [
+        320,
+        72
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        24,
+        7,
+        112,
+        17
+      ],
+      "textColor": "#1F2E3A",
+      "anchor1x": [
+        80,
+        32
+      ],
+      "resize": "fixed canvas; ellipsize long names; tail must remain centered",
+      "note": "Self label is runtime localized text. No additional icons baked."
+    },
+    {
+      "id": "ui_hud_wrong_way_normal",
+      "svg": "hud/ui_hud_wrong_way_normal.svg",
+      "png": "hud/ui_hud_wrong_way_normal@2x.png",
+      "logicalSize": [
+        120,
+        120
+      ],
+      "pixelSize": [
+        240,
+        240
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "fixedSemanticColor": true,
+      "animation": "gentle single entrance; no rapid flashing"
+    },
+    {
+      "id": "ui_hud_last_lap_normal",
+      "svg": "hud/ui_hud_last_lap_normal.svg",
+      "png": "hud/ui_hud_last_lap_normal@2x.png",
+      "logicalSize": [
+        360,
+        90
+      ],
+      "pixelSize": [
+        720,
+        180
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        82,
+        27,
+        230,
+        35
+      ],
+      "iconRect1x": [
+        43,
+        27,
+        34,
+        34
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          42,
+          56,
+          42,
+          56
+        ],
+        "insets2x": [
+          84,
+          112,
+          84,
+          112
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_flag_normal",
+      "svg": "race/ui_race_flag_normal.svg",
+      "png": "race/ui_race_flag_normal@2x.png",
+      "logicalSize": [
+        32,
+        32
+      ],
+      "pixelSize": [
+        64,
+        64
+      ],
+      "textBaked": false,
+      "padding": "8%"
+    },
+    {
+      "id": "ui_feedback_edge_boost",
+      "svg": "feedback/ui_feedback_edge_boost.svg",
+      "png": "feedback/ui_feedback_edge_boost@2x.png",
+      "logicalSize": [
+        1920,
+        1080
+      ],
+      "pixelSize": [
+        3840,
+        2160
+      ],
+      "textBaked": false,
+      "padding": "edge-to-edge exception",
+      "centerTransparentRect1x": [
+        422,
+        237,
+        1076,
+        606
+      ],
+      "blend": "normal alpha; pointer-events:none; below HUD",
+      "suggestedOpacity": 0.55,
+      "animation": "hold only during boost; ease in/out",
+      "stretch": "fill viewport; gradients may be nonuniformly scaled",
+      "note": "Not a world-space particle or drift texture. 3840x2160 PNG provided; prefer SVG/CSS for runtime memory."
+    },
+    {
+      "id": "ui_feedback_edge_hit",
+      "svg": "feedback/ui_feedback_edge_hit.svg",
+      "png": "feedback/ui_feedback_edge_hit@2x.png",
+      "logicalSize": [
+        1920,
+        1080
+      ],
+      "pixelSize": [
+        3840,
+        2160
+      ],
+      "textBaked": false,
+      "padding": "edge-to-edge exception",
+      "centerTransparentRect1x": [
+        422,
+        237,
+        1076,
+        606
+      ],
+      "blend": "normal alpha; pointer-events:none; below HUD",
+      "suggestedOpacity": 0.7,
+      "animation": "one short pulse, no loop",
+      "stretch": "fill viewport; gradients may be nonuniformly scaled",
+      "note": "Not a world-space particle or drift texture. 3840x2160 PNG provided; prefer SVG/CSS for runtime memory."
+    },
+    {
+      "id": "ui_race_countdown_3",
+      "svg": "race/ui_race_countdown_3.svg",
+      "png": "race/ui_race_countdown_3@2x.png",
+      "logicalSize": [
+        240,
+        240
+      ],
+      "pixelSize": [
+        480,
+        480
+      ],
+      "textBaked": true,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "lettering": "3",
+      "uniformScaleOnly": true
+    },
+    {
+      "id": "ui_race_countdown_2",
+      "svg": "race/ui_race_countdown_2.svg",
+      "png": "race/ui_race_countdown_2@2x.png",
+      "logicalSize": [
+        240,
+        240
+      ],
+      "pixelSize": [
+        480,
+        480
+      ],
+      "textBaked": true,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "lettering": "2",
+      "uniformScaleOnly": true
+    },
+    {
+      "id": "ui_race_countdown_1",
+      "svg": "race/ui_race_countdown_1.svg",
+      "png": "race/ui_race_countdown_1@2x.png",
+      "logicalSize": [
+        240,
+        240
+      ],
+      "pixelSize": [
+        480,
+        480
+      ],
+      "textBaked": true,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "lettering": "1",
+      "uniformScaleOnly": true
+    },
+    {
+      "id": "ui_race_start_zh",
+      "svg": "race/ui_race_start_zh.svg",
+      "png": "race/ui_race_start_zh@2x.png",
+      "logicalSize": [
+        520,
+        240
+      ],
+      "pixelSize": [
+        1040,
+        480
+      ],
+      "textBaked": true,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "lettering": "出发！",
+      "uniformScaleOnly": true,
+      "note": "Lettering converted to vector paths; no external font dependency."
+    },
+    {
+      "id": "ui_race_start_en",
+      "svg": "race/ui_race_start_en.svg",
+      "png": "race/ui_race_start_en@2x.png",
+      "logicalSize": [
+        520,
+        240
+      ],
+      "pixelSize": [
+        1040,
+        480
+      ],
+      "textBaked": true,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "lettering": "GO!",
+      "uniformScaleOnly": true,
+      "note": "Lettering converted to vector paths; no external font dependency."
+    },
+    {
+      "id": "ui_race_start_light_off",
+      "svg": "race/ui_race_start_light_off.svg",
+      "png": "race/ui_race_start_light_off@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "note": "Semantic start-light colors fixed. Red=wait, green=go. Runtime countdown text also signals state."
+    },
+    {
+      "id": "ui_race_start_light_red",
+      "svg": "race/ui_race_start_light_red.svg",
+      "png": "race/ui_race_start_light_red@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "note": "Semantic start-light colors fixed. Red=wait, green=go. Runtime countdown text also signals state."
+    },
+    {
+      "id": "ui_race_start_light_green",
+      "svg": "race/ui_race_start_light_green.svg",
+      "png": "race/ui_race_start_light_green@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "note": "Semantic start-light colors fixed. Red=wait, green=go. Runtime countdown text also signals state."
+    },
+    {
+      "id": "ui_race_banner_good",
+      "svg": "race/ui_race_banner_good.svg",
+      "png": "race/ui_race_banner_good@2x.png",
+      "logicalSize": [
+        600,
+        120
+      ],
+      "pixelSize": [
+        1200,
+        240
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        82,
+        34,
+        436,
+        50
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          56,
+          86,
+          56,
+          86
+        ],
+        "insets2x": [
+          112,
+          172,
+          112,
+          172
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_banner_bad",
+      "svg": "race/ui_race_banner_bad.svg",
+      "png": "race/ui_race_banner_bad@2x.png",
+      "logicalSize": [
+        600,
+        120
+      ],
+      "pixelSize": [
+        1200,
+        240
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        82,
+        34,
+        436,
+        50
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          56,
+          86,
+          56,
+          86
+        ],
+        "insets2x": [
+          112,
+          172,
+          112,
+          172
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_banner_finish",
+      "svg": "race/ui_race_banner_finish.svg",
+      "png": "race/ui_race_banner_finish@2x.png",
+      "logicalSize": [
+        600,
+        120
+      ],
+      "pixelSize": [
+        1200,
+        240
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        82,
+        34,
+        436,
+        50
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          56,
+          86,
+          56,
+          86
+        ],
+        "insets2x": [
+          112,
+          172,
+          112,
+          172
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_toast_normal",
+      "svg": "race/ui_race_toast_normal.svg",
+      "png": "race/ui_race_toast_normal@2x.png",
+      "logicalSize": [
+        360,
+        44
+      ],
+      "pixelSize": [
+        720,
+        88
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        47,
+        12,
+        266,
+        20
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          21,
+          46,
+          21,
+          46
+        ],
+        "insets2x": [
+          42,
+          92,
+          42,
+          92
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_pop_yellow",
+      "svg": "race/ui_race_pop_yellow.svg",
+      "png": "race/ui_race_pop_yellow@2x.png",
+      "logicalSize": [
+        220,
+        64
+      ],
+      "pixelSize": [
+        440,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        38,
+        18,
+        144,
+        28
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          30,
+          43,
+          30,
+          43
+        ],
+        "insets2x": [
+          60,
+          86,
+          60,
+          86
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_pop_cyan",
+      "svg": "race/ui_race_pop_cyan.svg",
+      "png": "race/ui_race_pop_cyan@2x.png",
+      "logicalSize": [
+        220,
+        64
+      ],
+      "pixelSize": [
+        440,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        38,
+        18,
+        144,
+        28
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          30,
+          43,
+          30,
+          43
+        ],
+        "insets2x": [
+          60,
+          86,
+          60,
+          86
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_pop_coral",
+      "svg": "race/ui_race_pop_coral.svg",
+      "png": "race/ui_race_pop_coral@2x.png",
+      "logicalSize": [
+        220,
+        64
+      ],
+      "pixelSize": [
+        440,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        38,
+        18,
+        144,
+        28
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          30,
+          43,
+          30,
+          43
+        ],
+        "insets2x": [
+          60,
+          86,
+          60,
+          86
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      }
+    },
+    {
+      "id": "ui_race_combo_normal",
+      "svg": "race/ui_race_combo_normal.svg",
+      "png": "race/ui_race_combo_normal@2x.png",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "pixelSize": [
+        192,
+        192
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        22,
+        30,
+        52,
+        36
+      ],
+      "textColor": "#1F2E3A",
+      "uniformScaleOnly": true
+    },
+    {
+      "id": "ui_race_grid_tag_normal",
+      "svg": "race/ui_race_grid_tag_normal.svg",
+      "png": "race/ui_race_grid_tag_normal@2x.png",
+      "logicalSize": [
+        180,
+        36
+      ],
+      "pixelSize": [
+        360,
+        72
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        25,
+        8,
+        130,
+        19
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          17,
+          28,
+          17,
+          28
+        ],
+        "insets2x": [
+          34,
+          56,
+          34,
+          56
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      },
+      "note": "Starting lineup mini card. Use ellipsis for long names."
+    },
+    {
+      "id": "ui_race_grid_tag_self",
+      "svg": "race/ui_race_grid_tag_self.svg",
+      "png": "race/ui_race_grid_tag_self@2x.png",
+      "logicalSize": [
+        180,
+        36
+      ],
+      "pixelSize": [
+        360,
+        72
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        25,
+        8,
+        130,
+        19
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          17,
+          28,
+          17,
+          28
+        ],
+        "insets2x": [
+          34,
+          56,
+          34,
+          56
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal only; maintain logical height"
+      },
+      "note": "Starting lineup mini card. Use ellipsis for long names."
+    },
+    {
+      "id": "ui_race_speech_normal",
+      "svg": "race/ui_race_speech_normal.svg",
+      "png": "race/ui_race_speech_normal@2x.png",
+      "logicalSize": [
+        280,
+        60
+      ],
+      "pixelSize": [
+        560,
+        120
+      ],
+      "textBaked": false,
+      "padding": "at least 8% canvas; screen-edge masks exempt",
+      "textRect1x": [
+        40,
+        16,
+        200,
+        22
+      ],
+      "textColor": "#1F2E3A",
+      "resize": "fixed size; ellipsize long text; localized runtime text"
+    }
+  ],
+  "status": {
+    "gameIntegrated": false,
+    "existingItemIconsModified": false
+  },
+  "runtime": {
+    "centerExclusion": "screen center 40% wide x 30% high: no persistent HUD; countdown allowed pre-start only",
+    "priority": [
+      "countdown/start before race",
+      "wrong-way upper center until resolved",
+      "last-lap/finish transient upper center",
+      "one queued toast"
+    ],
+    "nameplates": "project world position; hide behind camera/occluders as appropriate; clamp size; self label optional in chase view",
+    "motion": "respect prefers-reduced-motion; no repetitive high-frequency flashes",
+    "suggestedDurationsMs": {
+      "countStep": 1000,
+      "start": 650,
+      "lastLap": 1800,
+      "toast": 2200,
+      "hit": 280,
+      "fade": 180
+    },
+    "timingAuthority": "Game events authoritative. Demo durations never replace server race timing."
+  },
+  "pending": [
+    "in-engine five-background readability tests",
+    "actual mobile and race-camera verification",
+    "remaining lobby/results/touch UI",
+    "new duo item icon; original 12 remain authoritative"
+  ]
+}

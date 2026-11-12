@@ -1,0 +1,312 @@
+{
+  "file": "rival_3.parts.glb",
+  "triangles": 3105,
+  "vertices": 3777,
+  "bbox": {
+    "min": [
+      -0.8704,
+      -1,
+      -0.611
+    ],
+    "max": [
+      0.8704,
+      1,
+      0.611
+    ]
+  },
+  "size": [
+    1.7408,
+    2,
+    1.222
+  ],
+  "height": 2,
+  "up": "y",
+  "textures": [
+    {
+      "name": "",
+      "width": 512,
+      "height": 512,
+      "mime": "image/webp"
+    }
+  ],
+  "parts": [
+    {
+      "name": "part_00",
+      "triangles": 1900,
+      "vertices": 2352,
+      "bbox": {
+        "min": [
+          -0.8704,
+          -0.8497,
+          -0.611
+        ],
+        "max": [
+          0.8704,
+          1,
+          0.611
+        ]
+      },
+      "center": [
+        0,
+        0.0752,
+        0
+      ],
+      "size": [
+        1.7408,
+        1.8497,
+        1.222
+      ],
+      "hints": [
+        "largest part (probably the body/chassis)"
+      ]
+    },
+    {
+      "name": "part_01",
+      "triangles": 205,
+      "vertices": 337,
+      "bbox": {
+        "min": [
+          0.0894,
+          -0.503,
+          -0.372
+        ],
+        "max": [
+          0.8214,
+          0.297,
+          0.3697
+        ]
+      },
+      "center": [
+        0.4554,
+        -0.103,
+        -0.0011
+      ],
+      "size": [
+        0.732,
+        0.8,
+        0.7417
+      ],
+      "hints": [
+        "right side (+X)"
+      ]
+    },
+    {
+      "name": "part_02",
+      "triangles": 194,
+      "vertices": 192,
+      "bbox": {
+        "min": [
+          -0.7487,
+          -1,
+          0.358
+        ],
+        "max": [
+          -0.2288,
+          -0.5089,
+          0.5925
+        ]
+      },
+      "center": [
+        -0.4887,
+        -0.7544,
+        0.4752
+      ],
+      "size": [
+        0.5199,
+        0.4911,
+        0.2345
+      ],
+      "hints": [
+        "near the bottom (feet/wheels/base?)",
+        "left side (-X)",
+        "mirror pair with part_03"
+      ]
+    },
+    {
+      "name": "part_03",
+      "triangles": 192,
+      "vertices": 177,
+      "bbox": {
+        "min": [
+          0.231,
+          -1,
+          0.3584
+        ],
+        "max": [
+          0.7517,
+          -0.5088,
+          0.5922
+        ]
+      },
+      "center": [
+        0.4914,
+        -0.7544,
+        0.4753
+      ],
+      "size": [
+        0.5206,
+        0.4912,
+        0.2338
+      ],
+      "hints": [
+        "near the bottom (feet/wheels/base?)",
+        "right side (+X)",
+        "mirror pair with part_02"
+      ]
+    },
+    {
+      "name": "part_04",
+      "triangles": 190,
+      "vertices": 178,
+      "bbox": {
+        "min": [
+          -0.7467,
+          -1,
+          -0.5942
+        ],
+        "max": [
+          -0.2282,
+          -0.5085,
+          -0.3602
+        ]
+      },
+      "center": [
+        -0.4874,
+        -0.7543,
+        -0.4772
+      ],
+      "size": [
+        0.5185,
+        0.4915,
+        0.2341
+      ],
+      "hints": [
+        "near the bottom (feet/wheels/base?)",
+        "left side (-X)",
+        "mirror pair with part_05"
+      ]
+    },
+    {
+      "name": "part_05",
+      "triangles": 190,
+      "vertices": 183,
+      "bbox": {
+        "min": [
+          0.2303,
+          -1,
+          -0.5946
+        ],
+        "max": [
+          0.751,
+          -0.5071,
+          -0.3601
+        ]
+      },
+      "center": [
+        0.4906,
+        -0.7535,
+        -0.4774
+      ],
+      "size": [
+        0.5207,
+        0.4929,
+        0.2346
+      ],
+      "hints": [
+        "near the bottom (feet/wheels/base?)",
+        "right side (+X)",
+        "mirror pair with part_04"
+      ]
+    },
+    {
+      "name": "part_06",
+      "triangles": 120,
+      "vertices": 251,
+      "bbox": {
+        "min": [
+          -0.793,
+          -0.5072,
+          -0.3635
+        ],
+        "max": [
+          0.1446,
+          0.2955,
+          0.3649
+        ]
+      },
+      "center": [
+        -0.3242,
+        -0.1059,
+        0.0007
+      ],
+      "size": [
+        0.9375,
+        0.8027,
+        0.7283
+      ],
+      "hints": []
+    },
+    {
+      "name": "part_07",
+      "triangles": 64,
+      "vertices": 50,
+      "bbox": {
+        "min": [
+          0.3438,
+          -0.1798,
+          -0.2797
+        ],
+        "max": [
+          0.4934,
+          -0.0286,
+          -0.0763
+        ]
+      },
+      "center": [
+        0.4186,
+        -0.1042,
+        -0.178
+      ],
+      "size": [
+        0.1496,
+        0.1513,
+        0.2034
+      ],
+      "hints": [
+        "right side (+X)",
+        "small accessory"
+      ]
+    },
+    {
+      "name": "part_08",
+      "triangles": 50,
+      "vertices": 57,
+      "bbox": {
+        "min": [
+          -0.2905,
+          -0.6142,
+          -0.3675
+        ],
+        "max": [
+          0.3005,
+          -0.4897,
+          -0.2848
+        ]
+      },
+      "center": [
+        0.005,
+        -0.5519,
+        -0.3262
+      ],
+      "size": [
+        0.591,
+        0.1245,
+        0.0827
+      ],
+      "hints": [
+        "small accessory"
+      ]
+    }
+  ],
+  "kind": "vehicle"
+}

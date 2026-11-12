@@ -1,0 +1,970 @@
+{
+  "batch": 5,
+  "version": "1.0.0",
+  "date": "2026-11-05",
+  "palette": {
+    "navy": "#1F2E3A",
+    "edge": "#182D3A",
+    "cream": "#F4EFDF",
+    "white": "#FFFFFF",
+    "cyan": "#2FE0E6",
+    "yellow": "#FFD23F",
+    "coral": "#FF6B57",
+    "muted": "#74848E"
+  },
+  "assets": [
+    {
+      "id": "ui_settings_panel_normal",
+      "svg": "settings/ui_settings_panel_normal.svg",
+      "png": "settings/ui_settings_panel_normal@2x.png",
+      "logicalSize": [
+        480,
+        480
+      ],
+      "pixelSize": [
+        960,
+        960
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "nineSlice": {
+        "insets1x": [
+          70,
+          70,
+          70,
+          70
+        ],
+        "insets2x": [
+          140,
+          140,
+          140,
+          140
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "both",
+        "minimumSize1x": [
+          141,
+          141
+        ]
+      },
+      "contentRect1x": [
+        66,
+        65,
+        348,
+        350
+      ]
+    },
+    {
+      "id": "ui_settings_switch_off",
+      "svg": "settings/ui_settings_switch_off.svg",
+      "png": "settings/ui_settings_switch_off@2x.png",
+      "logicalSize": [
+        84,
+        44
+      ],
+      "pixelSize": [
+        168,
+        88
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        84,
+        44
+      ],
+      "semantic": "position + tick/cross + runtime accessible label; disabled never inferred from color alone"
+    },
+    {
+      "id": "ui_settings_switch_on",
+      "svg": "settings/ui_settings_switch_on.svg",
+      "png": "settings/ui_settings_switch_on@2x.png",
+      "logicalSize": [
+        84,
+        44
+      ],
+      "pixelSize": [
+        168,
+        88
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        84,
+        44
+      ],
+      "semantic": "position + tick/cross + runtime accessible label; disabled never inferred from color alone"
+    },
+    {
+      "id": "ui_settings_switch_disabled_off",
+      "svg": "settings/ui_settings_switch_disabled_off.svg",
+      "png": "settings/ui_settings_switch_disabled_off@2x.png",
+      "logicalSize": [
+        84,
+        44
+      ],
+      "pixelSize": [
+        168,
+        88
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        84,
+        44
+      ],
+      "semantic": "position + tick/cross + runtime accessible label; disabled never inferred from color alone"
+    },
+    {
+      "id": "ui_settings_switch_disabled_on",
+      "svg": "settings/ui_settings_switch_disabled_on.svg",
+      "png": "settings/ui_settings_switch_disabled_on@2x.png",
+      "logicalSize": [
+        84,
+        44
+      ],
+      "pixelSize": [
+        168,
+        88
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        84,
+        44
+      ],
+      "semantic": "position + tick/cross + runtime accessible label; disabled never inferred from color alone"
+    },
+    {
+      "id": "ui_settings_slider_track_normal",
+      "svg": "settings/ui_settings_slider_track_normal.svg",
+      "png": "settings/ui_settings_slider_track_normal@2x.png",
+      "logicalSize": [
+        240,
+        24
+      ],
+      "pixelSize": [
+        480,
+        48
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "nineSlice": {
+        "insets1x": [
+          11,
+          30,
+          11,
+          30
+        ],
+        "insets2x": [
+          22,
+          60,
+          22,
+          60
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          61,
+          23
+        ]
+      },
+      "fillRect1x": [
+        24,
+        8,
+        192,
+        8
+      ],
+      "minimumHitArea1x": [
+        240,
+        44
+      ]
+    },
+    {
+      "id": "ui_settings_slider_fill_normal",
+      "svg": "settings/ui_settings_slider_fill_normal.svg",
+      "png": "settings/ui_settings_slider_fill_normal@2x.png",
+      "logicalSize": [
+        240,
+        24
+      ],
+      "pixelSize": [
+        480,
+        48
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "fillRect1x": [
+        24,
+        8,
+        192,
+        8
+      ],
+      "progress": "clip reveal by normalized value; never scale track outline"
+    },
+    {
+      "id": "ui_settings_slider_thumb_normal",
+      "svg": "settings/ui_settings_slider_thumb_normal.svg",
+      "png": "settings/ui_settings_slider_thumb_normal@2x.png",
+      "logicalSize": [
+        36,
+        36
+      ],
+      "pixelSize": [
+        72,
+        72
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "anchor1x": [
+        18,
+        18
+      ],
+      "minimumHitArea1x": [
+        44,
+        44
+      ]
+    },
+    {
+      "id": "ui_settings_slider_thumb_pressed",
+      "svg": "settings/ui_settings_slider_thumb_pressed.svg",
+      "png": "settings/ui_settings_slider_thumb_pressed@2x.png",
+      "logicalSize": [
+        36,
+        36
+      ],
+      "pixelSize": [
+        72,
+        72
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "anchor1x": [
+        18,
+        18
+      ],
+      "minimumHitArea1x": [
+        44,
+        44
+      ]
+    },
+    {
+      "id": "ui_settings_slider_thumb_disabled",
+      "svg": "settings/ui_settings_slider_thumb_disabled.svg",
+      "png": "settings/ui_settings_slider_thumb_disabled@2x.png",
+      "logicalSize": [
+        36,
+        36
+      ],
+      "pixelSize": [
+        72,
+        72
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "anchor1x": [
+        18,
+        18
+      ],
+      "minimumHitArea1x": [
+        44,
+        44
+      ]
+    },
+    {
+      "id": "ui_settings_dropdown_normal",
+      "svg": "settings/ui_settings_dropdown_normal.svg",
+      "png": "settings/ui_settings_dropdown_normal@2x.png",
+      "logicalSize": [
+        240,
+        52
+      ],
+      "pixelSize": [
+        480,
+        104
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "textRect1x": [
+        37,
+        15,
+        146,
+        22
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          24,
+          52,
+          24,
+          38
+        ],
+        "insets2x": [
+          48,
+          104,
+          48,
+          76
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          91,
+          49
+        ]
+      },
+      "minimumHitArea1x": [
+        240,
+        52
+      ]
+    },
+    {
+      "id": "ui_settings_dropdown_open",
+      "svg": "settings/ui_settings_dropdown_open.svg",
+      "png": "settings/ui_settings_dropdown_open@2x.png",
+      "logicalSize": [
+        240,
+        52
+      ],
+      "pixelSize": [
+        480,
+        104
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "textRect1x": [
+        37,
+        15,
+        146,
+        22
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          24,
+          52,
+          24,
+          38
+        ],
+        "insets2x": [
+          48,
+          104,
+          48,
+          76
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          91,
+          49
+        ]
+      },
+      "minimumHitArea1x": [
+        240,
+        52
+      ]
+    },
+    {
+      "id": "ui_settings_dropdown_disabled",
+      "svg": "settings/ui_settings_dropdown_disabled.svg",
+      "png": "settings/ui_settings_dropdown_disabled@2x.png",
+      "logicalSize": [
+        240,
+        52
+      ],
+      "pixelSize": [
+        480,
+        104
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "textRect1x": [
+        37,
+        15,
+        146,
+        22
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          24,
+          52,
+          24,
+          38
+        ],
+        "insets2x": [
+          48,
+          104,
+          48,
+          76
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          91,
+          49
+        ]
+      },
+      "minimumHitArea1x": [
+        240,
+        52
+      ]
+    },
+    {
+      "id": "ui_settings_close_normal",
+      "svg": "settings/ui_settings_close_normal.svg",
+      "png": "settings/ui_settings_close_normal@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "ui_settings_close_pressed",
+      "svg": "settings/ui_settings_close_pressed.svg",
+      "png": "settings/ui_settings_close_pressed@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "ui_touch_joystick_base_normal",
+      "svg": "touch/ui_touch_joystick_base_normal.svg",
+      "png": "touch/ui_touch_joystick_base_normal@2x.png",
+      "logicalSize": [
+        144,
+        144
+      ],
+      "pixelSize": [
+        288,
+        288
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "center1x": [
+        72,
+        72
+      ],
+      "thumbTravelRadius1x": 34,
+      "minimumHitArea1x": [
+        144,
+        144
+      ],
+      "note": "base stays fixed; move thumb only; configurable dead zone and pointer capture"
+    },
+    {
+      "id": "ui_touch_joystick_thumb_normal",
+      "svg": "touch/ui_touch_joystick_thumb_normal.svg",
+      "png": "touch/ui_touch_joystick_thumb_normal@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "anchor1x": [
+        32,
+        32
+      ],
+      "uniformScaleOnly": true
+    },
+    {
+      "id": "ui_touch_joystick_thumb_pressed",
+      "svg": "touch/ui_touch_joystick_thumb_pressed.svg",
+      "png": "touch/ui_touch_joystick_thumb_pressed@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "anchor1x": [
+        32,
+        32
+      ],
+      "uniformScaleOnly": true
+    },
+    {
+      "id": "ui_touch_left_normal",
+      "svg": "touch/ui_touch_left_normal.svg",
+      "png": "touch/ui_touch_left_normal@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        64,
+        64
+      ],
+      "uniformScaleOnly": true,
+      "action": "left",
+      "trigger": "held until pointerup/pointercancel/lost capture; clear on blur",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_touch_left_pressed",
+      "svg": "touch/ui_touch_left_pressed.svg",
+      "png": "touch/ui_touch_left_pressed@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        64,
+        64
+      ],
+      "uniformScaleOnly": true,
+      "action": "left",
+      "trigger": "held until pointerup/pointercancel/lost capture; clear on blur",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_touch_right_normal",
+      "svg": "touch/ui_touch_right_normal.svg",
+      "png": "touch/ui_touch_right_normal@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        64,
+        64
+      ],
+      "uniformScaleOnly": true,
+      "action": "right",
+      "trigger": "held until pointerup/pointercancel/lost capture; clear on blur",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_touch_right_pressed",
+      "svg": "touch/ui_touch_right_pressed.svg",
+      "png": "touch/ui_touch_right_pressed@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        64,
+        64
+      ],
+      "uniformScaleOnly": true,
+      "action": "right",
+      "trigger": "held until pointerup/pointercancel/lost capture; clear on blur",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_touch_drift_normal",
+      "svg": "touch/ui_touch_drift_normal.svg",
+      "png": "touch/ui_touch_drift_normal@2x.png",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "pixelSize": [
+        192,
+        192
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        96,
+        96
+      ],
+      "uniformScaleOnly": true,
+      "action": "drift",
+      "trigger": "held until pointerup/pointercancel/lost capture; clear on blur",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_touch_drift_pressed",
+      "svg": "touch/ui_touch_drift_pressed.svg",
+      "png": "touch/ui_touch_drift_pressed@2x.png",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "pixelSize": [
+        192,
+        192
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        96,
+        96
+      ],
+      "uniformScaleOnly": true,
+      "action": "drift",
+      "trigger": "held until pointerup/pointercancel/lost capture; clear on blur",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_touch_item_normal",
+      "svg": "touch/ui_touch_item_normal.svg",
+      "png": "touch/ui_touch_item_normal@2x.png",
+      "logicalSize": [
+        88,
+        88
+      ],
+      "pixelSize": [
+        176,
+        176
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        88,
+        88
+      ],
+      "uniformScaleOnly": true,
+      "action": "item",
+      "trigger": "one-shot pointerdown; game decides availability/cooldown",
+      "note": "Neutral activation button; approved inventory icon remains in original HUD slot. Does not replace any of the 13 item icons."
+    },
+    {
+      "id": "ui_touch_item_pressed",
+      "svg": "touch/ui_touch_item_pressed.svg",
+      "png": "touch/ui_touch_item_pressed@2x.png",
+      "logicalSize": [
+        88,
+        88
+      ],
+      "pixelSize": [
+        176,
+        176
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        88,
+        88
+      ],
+      "uniformScaleOnly": true,
+      "action": "item",
+      "trigger": "one-shot pointerdown; game decides availability/cooldown",
+      "note": "Neutral activation button; approved inventory icon remains in original HUD slot. Does not replace any of the 13 item icons."
+    },
+    {
+      "id": "ui_touch_reset_normal",
+      "svg": "touch/ui_touch_reset_normal.svg",
+      "png": "touch/ui_touch_reset_normal@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        64,
+        64
+      ],
+      "uniformScaleOnly": true,
+      "action": "reset",
+      "trigger": "one-shot pointerdown; game decides availability/cooldown",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_touch_reset_pressed",
+      "svg": "touch/ui_touch_reset_pressed.svg",
+      "png": "touch/ui_touch_reset_pressed@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "minimumHitArea1x": [
+        64,
+        64
+      ],
+      "uniformScaleOnly": true,
+      "action": "reset",
+      "trigger": "one-shot pointerdown; game decides availability/cooldown",
+      "note": "Runtime localized label recommended."
+    },
+    {
+      "id": "ui_system_reconnect_panel_normal",
+      "svg": "system/ui_system_reconnect_panel_normal.svg",
+      "png": "system/ui_system_reconnect_panel_normal@2x.png",
+      "logicalSize": [
+        480,
+        300
+      ],
+      "pixelSize": [
+        960,
+        600
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "nineSlice": {
+        "insets1x": [
+          62,
+          70,
+          62,
+          70
+        ],
+        "insets2x": [
+          124,
+          140,
+          124,
+          140
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "both",
+        "minimumSize1x": [
+          141,
+          125
+        ]
+      },
+      "contentRect1x": [
+        68,
+        46,
+        344,
+        208
+      ]
+    },
+    {
+      "id": "ui_system_connection_reconnecting",
+      "svg": "system/ui_system_connection_reconnecting.svg",
+      "png": "system/ui_system_connection_reconnecting@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "animation": "optional slow opacity pulse; static in reduced motion"
+    },
+    {
+      "id": "ui_system_connection_failed",
+      "svg": "system/ui_system_connection_failed.svg",
+      "png": "system/ui_system_connection_failed@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%"
+    },
+    {
+      "id": "ui_system_connection_restored",
+      "svg": "system/ui_system_connection_restored.svg",
+      "png": "system/ui_system_connection_restored@2x.png",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "pixelSize": [
+        128,
+        128
+      ],
+      "textBaked": false,
+      "padding": "at least 8%"
+    },
+    {
+      "id": "ui_system_loading_track_normal",
+      "svg": "system/ui_system_loading_track_normal.svg",
+      "png": "system/ui_system_loading_track_normal@2x.png",
+      "logicalSize": [
+        320,
+        28
+      ],
+      "pixelSize": [
+        640,
+        56
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "fillRect1x": [
+        32,
+        10,
+        256,
+        8
+      ],
+      "nineSlice": {
+        "insets1x": [
+          13,
+          40,
+          13,
+          40
+        ],
+        "insets2x": [
+          26,
+          80,
+          26,
+          80
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          81,
+          27
+        ]
+      }
+    },
+    {
+      "id": "ui_system_loading_fill_normal",
+      "svg": "system/ui_system_loading_fill_normal.svg",
+      "png": "system/ui_system_loading_fill_normal@2x.png",
+      "logicalSize": [
+        320,
+        28
+      ],
+      "pixelSize": [
+        640,
+        56
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "fillRect1x": [
+        32,
+        10,
+        256,
+        8
+      ],
+      "progress": "clip width using real progress; no fake percentage while reconnecting"
+    },
+    {
+      "id": "ui_system_recovery_background_normal",
+      "svg": "system/ui_system_recovery_background_normal.svg",
+      "png": "system/ui_system_recovery_background_normal@2x.png",
+      "logicalSize": [
+        1920,
+        1080
+      ],
+      "pixelSize": [
+        3840,
+        2160
+      ],
+      "textBaked": false,
+      "padding": "full-bleed exception",
+      "opaque": true,
+      "resize": "cover; centered crop; do not stretch nonuniformly",
+      "note": "Static non-black fallback. Place in DOM before restoring WebGL so it survives context loss. Do not allocate this through the lost canvas."
+    },
+    {
+      "id": "ui_system_loading_illustration_normal",
+      "svg": "system/ui_system_loading_illustration_normal.svg",
+      "png": "system/ui_system_loading_illustration_normal@2x.png",
+      "logicalSize": [
+        128,
+        112
+      ],
+      "pixelSize": [
+        256,
+        224
+      ],
+      "textBaked": false,
+      "padding": "at least 8%",
+      "uniformScaleOnly": true,
+      "note": "Original simple kart + route motif, theme-neutral, no external character or logo."
+    }
+  ],
+  "reused": [
+    "reused/ui_system_primary_button_normal.svg",
+    "reused/ui_system_primary_button_normal@2x.png",
+    "reused/ui_system_primary_button_hover.svg",
+    "reused/ui_system_primary_button_hover@2x.png",
+    "reused/ui_system_primary_button_pressed.svg",
+    "reused/ui_system_primary_button_pressed@2x.png",
+    "reused/ui_system_primary_button_disabled.svg",
+    "reused/ui_system_primary_button_disabled@2x.png"
+  ],
+  "status": {
+    "gameIntegrated": false,
+    "existingItemIconsModified": false
+  },
+  "inputContract": {
+    "minimumTouchTarget": 44,
+    "multiTouch": true,
+    "holdActions": [
+      "steer",
+      "drift"
+    ],
+    "oneShotActions": [
+      "item",
+      "reset"
+    ],
+    "cancelAllOn": [
+      "blur",
+      "visibility hidden",
+      "disconnect",
+      "pointercancel"
+    ],
+    "resetAuthority": "existing game rules; no automatic respawn in this art package"
+  },
+  "scope": "settings, mobile controls, loading/reconnect/recovery visuals; no game logic or actual server integration",
+  "pending": [
+    "five actual track backgrounds readability",
+    "physical mobile multitouch and safe-area tests",
+    "real WebGL context-loss recovery and network reconnect",
+    "bind settings to actual game preferences"
+  ]
+}

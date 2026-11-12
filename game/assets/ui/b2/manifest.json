@@ -1,0 +1,766 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-05",
+  "batch": 2,
+  "scope": "lap/timer/speed/drift/minimap/settings/fullscreen",
+  "palette": {
+    "navy": "#1F2E3A",
+    "edge": "#182D3A",
+    "cream": "#F4EFDF",
+    "white": "#FFFFFF",
+    "cyan": "#2FE0E6",
+    "yellow": "#FFD23F",
+    "coral": "#FF6B57",
+    "driftBlue": "#45B8FF",
+    "driftOrange": "#FFA548",
+    "driftPurple": "#BE7AF4"
+  },
+  "assets": [
+    {
+      "id": "ui_hud_lap_tag_normal",
+      "svg": "hud/ui_hud_lap_tag_normal.svg",
+      "png": "hud/ui_hud_lap_tag_normal@2x.png",
+      "logicalSize": [
+        140,
+        36
+      ],
+      "pixelSize": [
+        280,
+        72
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "textRect1x": [
+        27,
+        10,
+        86,
+        15
+      ],
+      "nineSlice": {
+        "insets1x": {
+          "top": 17,
+          "right": 28,
+          "bottom": 17,
+          "left": 28
+        },
+        "insets2x": {
+          "top": 34,
+          "right": 56,
+          "bottom": 34,
+          "left": 56
+        },
+        "stretch": "horizontal only; preserve logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 57
+      },
+      "note": "Used twice for lap and race count. Runtime text; do not bake numbers."
+    },
+    {
+      "id": "ui_hud_timer_normal",
+      "svg": "hud/ui_hud_timer_normal.svg",
+      "png": "hud/ui_hud_timer_normal@2x.png",
+      "logicalSize": [
+        220,
+        64
+      ],
+      "pixelSize": [
+        440,
+        128
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "textRect1x": [
+        67,
+        15,
+        120,
+        34
+      ],
+      "lineRects1x": [
+        [
+          67,
+          15,
+          120,
+          20
+        ],
+        [
+          67,
+          35,
+          120,
+          14
+        ]
+      ],
+      "iconRect1x": [
+        32,
+        20,
+        24,
+        24
+      ],
+      "nineSlice": {
+        "insets1x": {
+          "top": 30,
+          "right": 43,
+          "bottom": 30,
+          "left": 43
+        },
+        "insets2x": {
+          "top": 60,
+          "right": 86,
+          "bottom": 60,
+          "left": 86
+        },
+        "stretch": "horizontal only; preserve logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 87
+      }
+    },
+    {
+      "id": "ui_hud_stopwatch_icon_normal",
+      "svg": "hud/ui_hud_stopwatch_icon_normal.svg",
+      "png": "hud/ui_hud_stopwatch_icon_normal@2x.png",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "pixelSize": [
+        48,
+        48
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "fixedSemanticColor": true
+    },
+    {
+      "id": "ui_hud_speed_normal",
+      "svg": "hud/ui_hud_speed_normal.svg",
+      "png": "hud/ui_hud_speed_normal@2x.png",
+      "logicalSize": [
+        220,
+        80
+      ],
+      "pixelSize": [
+        440,
+        160
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "textRect1x": [
+        70,
+        20,
+        114,
+        40
+      ],
+      "iconRect1x": [
+        33,
+        28,
+        26,
+        26
+      ],
+      "nineSlice": {
+        "insets1x": {
+          "top": 38,
+          "right": 47,
+          "bottom": 38,
+          "left": 47
+        },
+        "insets2x": {
+          "top": 76,
+          "right": 94,
+          "bottom": 76,
+          "left": 94
+        },
+        "stretch": "horizontal only; preserve logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 95
+      },
+      "note": "Runtime speed and localized unit. Pair with drift below, keep gap 4 logical px."
+    },
+    {
+      "id": "ui_hud_speed_icon_normal",
+      "svg": "hud/ui_hud_speed_icon_normal.svg",
+      "png": "hud/ui_hud_speed_icon_normal@2x.png",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "pixelSize": [
+        48,
+        48
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "fixedSemanticColor": true
+    },
+    {
+      "id": "ui_hud_drift_track_empty",
+      "svg": "hud/ui_hud_drift_track_empty.svg",
+      "png": "hud/ui_hud_drift_track_empty@2x.png",
+      "logicalSize": [
+        240,
+        18
+      ],
+      "pixelSize": [
+        480,
+        36
+      ],
+      "state": "empty",
+      "textBaked": false,
+      "nineSlice": {
+        "insets1x": {
+          "top": 8,
+          "right": 29,
+          "bottom": 8,
+          "left": 29
+        },
+        "insets2x": {
+          "top": 16,
+          "right": 58,
+          "bottom": 16,
+          "left": 58
+        },
+        "stretch": "horizontal only; preserve logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 59
+      },
+      "fillRect1x": [
+        24,
+        6,
+        192,
+        6
+      ],
+      "note": "The actual fill area excludes transparent canvas padding."
+    },
+    {
+      "id": "ui_hud_drift_fill_blue",
+      "svg": "hud/ui_hud_drift_fill_blue.svg",
+      "png": "hud/ui_hud_drift_fill_blue@2x.png",
+      "logicalSize": [
+        240,
+        18
+      ],
+      "pixelSize": [
+        480,
+        36
+      ],
+      "state": "blue",
+      "textBaked": false,
+      "nineSlice": {
+        "insets1x": {
+          "top": 8,
+          "right": 28,
+          "bottom": 8,
+          "left": 28
+        },
+        "insets2x": {
+          "top": 16,
+          "right": 56,
+          "bottom": 16,
+          "left": 56
+        },
+        "stretch": "horizontal only; preserve logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 57
+      },
+      "fillRect1x": [
+        24,
+        6,
+        192,
+        6
+      ],
+      "fixedSemanticColor": true,
+      "progress": "Clip right edge at 24 + 192 * progress for default width. Never scale full texture to animate; clamp progress 0..1."
+    },
+    {
+      "id": "ui_hud_drift_fill_orange",
+      "svg": "hud/ui_hud_drift_fill_orange.svg",
+      "png": "hud/ui_hud_drift_fill_orange@2x.png",
+      "logicalSize": [
+        240,
+        18
+      ],
+      "pixelSize": [
+        480,
+        36
+      ],
+      "state": "orange",
+      "textBaked": false,
+      "nineSlice": {
+        "insets1x": {
+          "top": 8,
+          "right": 28,
+          "bottom": 8,
+          "left": 28
+        },
+        "insets2x": {
+          "top": 16,
+          "right": 56,
+          "bottom": 16,
+          "left": 56
+        },
+        "stretch": "horizontal only; preserve logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 57
+      },
+      "fillRect1x": [
+        24,
+        6,
+        192,
+        6
+      ],
+      "fixedSemanticColor": true,
+      "progress": "Clip right edge at 24 + 192 * progress for default width. Never scale full texture to animate; clamp progress 0..1."
+    },
+    {
+      "id": "ui_hud_drift_fill_purple",
+      "svg": "hud/ui_hud_drift_fill_purple.svg",
+      "png": "hud/ui_hud_drift_fill_purple@2x.png",
+      "logicalSize": [
+        240,
+        18
+      ],
+      "pixelSize": [
+        480,
+        36
+      ],
+      "state": "purple",
+      "textBaked": false,
+      "nineSlice": {
+        "insets1x": {
+          "top": 8,
+          "right": 28,
+          "bottom": 8,
+          "left": 28
+        },
+        "insets2x": {
+          "top": 16,
+          "right": 56,
+          "bottom": 16,
+          "left": 56
+        },
+        "stretch": "horizontal only; preserve logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 57
+      },
+      "fillRect1x": [
+        24,
+        6,
+        192,
+        6
+      ],
+      "fixedSemanticColor": true,
+      "progress": "Clip right edge at 24 + 192 * progress for default width. Never scale full texture to animate; clamp progress 0..1."
+    },
+    {
+      "id": "ui_hud_drift_ticks_normal",
+      "svg": "hud/ui_hud_drift_ticks_normal.svg",
+      "png": "hud/ui_hud_drift_ticks_normal@2x.png",
+      "logicalSize": [
+        240,
+        18
+      ],
+      "pixelSize": [
+        480,
+        36
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "note": "Optional equal thirds guide only. Real gameplay thresholds override this overlay. Keep endpoints and move ticks with fill rect when width changes."
+    },
+    {
+      "id": "ui_hud_drift_tick_normal",
+      "svg": "hud/ui_hud_drift_tick_normal.svg",
+      "png": "hud/ui_hud_drift_tick_normal@2x.png",
+      "logicalSize": [
+        12,
+        18
+      ],
+      "pixelSize": [
+        24,
+        36
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "note": "Place separate tick at runtime threshold positions; do not stretch this glyph."
+    },
+    {
+      "id": "ui_hud_minimap_normal",
+      "svg": "hud/ui_hud_minimap_normal.svg",
+      "png": "hud/ui_hud_minimap_normal@2x.png",
+      "logicalSize": [
+        160,
+        160
+      ],
+      "pixelSize": [
+        320,
+        320
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "mapRect1x": [
+        29,
+        29,
+        102,
+        102
+      ],
+      "layerOrder": [
+        "neutral base",
+        "optional theme border mask",
+        "runtime track",
+        "markers"
+      ],
+      "note": "Track is drawn at runtime, not included in this asset. Uniform scale only."
+    },
+    {
+      "id": "ui_layers_minimap_border_mask",
+      "svg": "layers/ui_layers_minimap_border_mask.svg",
+      "png": "layers/ui_layers_minimap_border_mask@2x.png",
+      "logicalSize": [
+        160,
+        160
+      ],
+      "pixelSize": [
+        320,
+        320
+      ],
+      "state": "mask",
+      "textBaked": false,
+      "tintDefault": "#2FE0E6",
+      "themeTintAllowed": true,
+      "alignment": "same canvas and scale as minimap base"
+    },
+    {
+      "id": "ui_hud_minimap_marker_self",
+      "svg": "hud/ui_hud_minimap_marker_self.svg",
+      "png": "hud/ui_hud_minimap_marker_self@2x.png",
+      "logicalSize": [
+        16,
+        16
+      ],
+      "pixelSize": [
+        32,
+        32
+      ],
+      "state": "self",
+      "textBaked": false,
+      "fixedSemanticColor": true,
+      "note": "self = center dot; leader = center diamond; opponent = plain. If leader is self, use self marker and separate rank indication."
+    },
+    {
+      "id": "ui_hud_minimap_marker_opponent",
+      "svg": "hud/ui_hud_minimap_marker_opponent.svg",
+      "png": "hud/ui_hud_minimap_marker_opponent@2x.png",
+      "logicalSize": [
+        16,
+        16
+      ],
+      "pixelSize": [
+        32,
+        32
+      ],
+      "state": "opponent",
+      "textBaked": false,
+      "fixedSemanticColor": true,
+      "note": "self = center dot; leader = center diamond; opponent = plain. If leader is self, use self marker and separate rank indication."
+    },
+    {
+      "id": "ui_hud_minimap_marker_leader",
+      "svg": "hud/ui_hud_minimap_marker_leader.svg",
+      "png": "hud/ui_hud_minimap_marker_leader@2x.png",
+      "logicalSize": [
+        16,
+        16
+      ],
+      "pixelSize": [
+        32,
+        32
+      ],
+      "state": "leader",
+      "textBaked": false,
+      "fixedSemanticColor": true,
+      "note": "self = center dot; leader = center diamond; opponent = plain. If leader is self, use self marker and separate rank indication."
+    },
+    {
+      "id": "ui_system_settings_normal",
+      "svg": "system/ui_system_settings_normal.svg",
+      "png": "system/ui_system_settings_normal@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_settings_hover",
+      "svg": "system/ui_system_settings_hover.svg",
+      "png": "system/ui_system_settings_hover@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "hover",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_settings_pressed",
+      "svg": "system/ui_system_settings_pressed.svg",
+      "png": "system/ui_system_settings_pressed@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "pressed",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_settings_disabled",
+      "svg": "system/ui_system_settings_disabled.svg",
+      "png": "system/ui_system_settings_disabled@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "disabled",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_enter_normal",
+      "svg": "system/ui_system_fullscreen_enter_normal.svg",
+      "png": "system/ui_system_fullscreen_enter_normal@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_enter_hover",
+      "svg": "system/ui_system_fullscreen_enter_hover.svg",
+      "png": "system/ui_system_fullscreen_enter_hover@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "hover",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_enter_pressed",
+      "svg": "system/ui_system_fullscreen_enter_pressed.svg",
+      "png": "system/ui_system_fullscreen_enter_pressed@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "pressed",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_enter_disabled",
+      "svg": "system/ui_system_fullscreen_enter_disabled.svg",
+      "png": "system/ui_system_fullscreen_enter_disabled@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "disabled",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_exit_normal",
+      "svg": "system/ui_system_fullscreen_exit_normal.svg",
+      "png": "system/ui_system_fullscreen_exit_normal@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "normal",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_exit_hover",
+      "svg": "system/ui_system_fullscreen_exit_hover.svg",
+      "png": "system/ui_system_fullscreen_exit_hover@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "hover",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_exit_pressed",
+      "svg": "system/ui_system_fullscreen_exit_pressed.svg",
+      "png": "system/ui_system_fullscreen_exit_pressed@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "pressed",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    },
+    {
+      "id": "ui_system_fullscreen_exit_disabled",
+      "svg": "system/ui_system_fullscreen_exit_disabled.svg",
+      "png": "system/ui_system_fullscreen_exit_disabled@2x.png",
+      "logicalSize": [
+        44,
+        44
+      ],
+      "pixelSize": [
+        88,
+        88
+      ],
+      "state": "disabled",
+      "textBaked": false,
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Full 44px canvas is hit area, not just visible shape. Fullscreen toggle has separate enter/exit geometry; states kept consistent."
+    }
+  ],
+  "reusedBatch1": [
+    {
+      "source": "hud/ui_hud_rank_normal@2x.png",
+      "file": "preview/reused_batch1/ui_hud_rank_normal@2x.png",
+      "sha256": "8c135dc8ffd39a6e52e3d13a8a42ee002ec0bd4988d461cf198fc73a96855613"
+    },
+    {
+      "source": "hud/ui_hud_item_slot_held@2x.png",
+      "file": "preview/reused_batch1/ui_hud_item_slot_held@2x.png",
+      "sha256": "8e4baf041c5510798cf7b17ceb57e1db95db6346a61c3ae908bce192e5287d7a"
+    },
+    {
+      "source": "items_original/01_fruit_boost.png",
+      "file": "preview/reused_batch1/01_fruit_boost.png",
+      "sha256": "6f5a4881d83d045ed2c4bb08cffee06c169fa8eb496d3218a6bc2230c678ab40"
+    }
+  ],
+  "layout": {
+    "rightColumn": "timer above minimap; controls below minimap",
+    "safeRegion": "central 40% width x 30% height kept free of persistent HUD",
+    "mobile": "use 44 CSS px button hit targets and safe-area insets; adapt groups rather than scale entire desktop HUD down"
+  },
+  "driftContract": {
+    "demoProgressOnly": true,
+    "actualThresholds": "must be provided by game; no gameplay changes authorized",
+    "stages": [
+      "blue",
+      "orange",
+      "purple"
+    ],
+    "themeTintAllowed": false,
+    "fillClipAtDefaultWidth": "x=24+192*clamp(progress,0,1)"
+  },
+  "status": {
+    "integratedIntoGame": false,
+    "fiveBackgroundQA": false,
+    "verifiedScope": "local browser and static asset QA only"
+  },
+  "pending": [
+    "remaining HUD: nameplates, wrong-way, last-lap, screen-edge feedback",
+    "banners/lobby/results/touch/system screens",
+    "new duo icon",
+    "real gameplay five-background and physical mobile testing"
+  ]
+}

@@ -1,0 +1,1900 @@
+{
+  "batch": 4,
+  "version": "1.2.0",
+  "date": "2026-11-05",
+  "palette": {
+    "navy": "#1F2E3A",
+    "edge": "#182D3A",
+    "cream": "#F4EFDF",
+    "white": "#FFFFFF",
+    "cyan": "#2FE0E6",
+    "yellow": "#FFD23F",
+    "coral": "#FF6B57"
+  },
+  "assets": [
+    {
+      "id": "ui_lobby_vehicle_card_normal",
+      "svg": "lobby/ui_lobby_vehicle_card_normal.svg",
+      "png": "lobby/ui_lobby_vehicle_card_normal@2x.png",
+      "logicalSize": [
+        240,
+        280
+      ],
+      "pixelSize": [
+        480,
+        560
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "imageRect1x": [
+        32,
+        36,
+        176,
+        138
+      ],
+      "nameRect1x": [
+        38,
+        187,
+        164,
+        23
+      ],
+      "statusRect1x": [
+        38,
+        214,
+        164,
+        18
+      ],
+      "textColor": "#F4EFDF",
+      "uniformScaleOnly": true,
+      "note": "Selection/occupancy is separate from pointer state. Occupied means unavailable, not locked monetization."
+    },
+    {
+      "id": "ui_lobby_vehicle_card_selected",
+      "svg": "lobby/ui_lobby_vehicle_card_selected.svg",
+      "png": "lobby/ui_lobby_vehicle_card_selected@2x.png",
+      "logicalSize": [
+        240,
+        280
+      ],
+      "pixelSize": [
+        480,
+        560
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "imageRect1x": [
+        32,
+        36,
+        176,
+        138
+      ],
+      "nameRect1x": [
+        38,
+        187,
+        164,
+        23
+      ],
+      "statusRect1x": [
+        38,
+        214,
+        164,
+        18
+      ],
+      "textColor": "#F4EFDF",
+      "uniformScaleOnly": true,
+      "note": "Selection/occupancy is separate from pointer state. Occupied means unavailable, not locked monetization."
+    },
+    {
+      "id": "ui_lobby_vehicle_card_occupied",
+      "svg": "lobby/ui_lobby_vehicle_card_occupied.svg",
+      "png": "lobby/ui_lobby_vehicle_card_occupied@2x.png",
+      "logicalSize": [
+        240,
+        280
+      ],
+      "pixelSize": [
+        480,
+        560
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "imageRect1x": [
+        32,
+        36,
+        176,
+        138
+      ],
+      "nameRect1x": [
+        38,
+        187,
+        164,
+        23
+      ],
+      "statusRect1x": [
+        38,
+        214,
+        164,
+        18
+      ],
+      "textColor": "#F4EFDF",
+      "uniformScaleOnly": true,
+      "note": "Selection/occupancy is separate from pointer state. Occupied means unavailable, not locked monetization."
+    },
+    {
+      "id": "ui_layers_vehicle_interaction_normal",
+      "svg": "layers/ui_layers_vehicle_interaction_normal.svg",
+      "png": "layers/ui_layers_vehicle_interaction_normal@2x.png",
+      "logicalSize": [
+        240,
+        280
+      ],
+      "pixelSize": [
+        480,
+        560
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "emptyByDesign": true,
+      "alignment": "same canvas as vehicle_card",
+      "layerOrder": "base > model thumbnail > runtime labels > interaction overlay",
+      "note": "Disabled also uses disabled/aria-disabled and disabled handlers; opacity alone is insufficient."
+    },
+    {
+      "id": "ui_layers_vehicle_interaction_hover",
+      "svg": "layers/ui_layers_vehicle_interaction_hover.svg",
+      "png": "layers/ui_layers_vehicle_interaction_hover@2x.png",
+      "logicalSize": [
+        240,
+        280
+      ],
+      "pixelSize": [
+        480,
+        560
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "emptyByDesign": false,
+      "alignment": "same canvas as vehicle_card",
+      "layerOrder": "base > model thumbnail > runtime labels > interaction overlay",
+      "note": "Disabled also uses disabled/aria-disabled and disabled handlers; opacity alone is insufficient."
+    },
+    {
+      "id": "ui_layers_vehicle_interaction_pressed",
+      "svg": "layers/ui_layers_vehicle_interaction_pressed.svg",
+      "png": "layers/ui_layers_vehicle_interaction_pressed@2x.png",
+      "logicalSize": [
+        240,
+        280
+      ],
+      "pixelSize": [
+        480,
+        560
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "emptyByDesign": false,
+      "alignment": "same canvas as vehicle_card",
+      "layerOrder": "base > model thumbnail > runtime labels > interaction overlay",
+      "note": "Disabled also uses disabled/aria-disabled and disabled handlers; opacity alone is insufficient."
+    },
+    {
+      "id": "ui_layers_vehicle_interaction_disabled",
+      "svg": "layers/ui_layers_vehicle_interaction_disabled.svg",
+      "png": "layers/ui_layers_vehicle_interaction_disabled@2x.png",
+      "logicalSize": [
+        240,
+        280
+      ],
+      "pixelSize": [
+        480,
+        560
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "emptyByDesign": false,
+      "alignment": "same canvas as vehicle_card",
+      "layerOrder": "base > model thumbnail > runtime labels > interaction overlay",
+      "note": "Disabled also uses disabled/aria-disabled and disabled handlers; opacity alone is insufficient."
+    },
+    {
+      "id": "ui_lobby_choice_idle_normal",
+      "svg": "lobby/ui_lobby_choice_idle_normal.svg",
+      "png": "lobby/ui_lobby_choice_idle_normal@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_choice_idle_hover",
+      "svg": "lobby/ui_lobby_choice_idle_hover.svg",
+      "png": "lobby/ui_lobby_choice_idle_hover@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_choice_idle_pressed",
+      "svg": "lobby/ui_lobby_choice_idle_pressed.svg",
+      "png": "lobby/ui_lobby_choice_idle_pressed@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_choice_idle_disabled",
+      "svg": "lobby/ui_lobby_choice_idle_disabled.svg",
+      "png": "lobby/ui_lobby_choice_idle_disabled@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_choice_selected_normal",
+      "svg": "lobby/ui_lobby_choice_selected_normal.svg",
+      "png": "lobby/ui_lobby_choice_selected_normal@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_choice_selected_hover",
+      "svg": "lobby/ui_lobby_choice_selected_hover.svg",
+      "png": "lobby/ui_lobby_choice_selected_hover@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_choice_selected_pressed",
+      "svg": "lobby/ui_lobby_choice_selected_pressed.svg",
+      "png": "lobby/ui_lobby_choice_selected_pressed@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_choice_selected_disabled",
+      "svg": "lobby/ui_lobby_choice_selected_disabled.svg",
+      "png": "lobby/ui_lobby_choice_selected_disabled@2x.png",
+      "logicalSize": [
+        160,
+        52
+      ],
+      "pixelSize": [
+        320,
+        104
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        33,
+        15,
+        94,
+        23
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          25,
+          34,
+          25,
+          34
+        ],
+        "insets2x": [
+          50,
+          68,
+          50,
+          68
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          69,
+          51
+        ]
+      },
+      "minimumHitArea1x": [
+        44,
+        44
+      ],
+      "note": "Reusable for category tabs and mode switch. Selection persists independently of pointer state."
+    },
+    {
+      "id": "ui_lobby_class_icon_heavy",
+      "svg": "lobby/ui_lobby_class_icon_heavy.svg",
+      "png": "lobby/ui_lobby_class_icon_heavy@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "tintable": true,
+      "note": "Monochrome glyph, runtime label required. Seven category icons distinguish silhouettes."
+    },
+    {
+      "id": "ui_lobby_class_icon_medium",
+      "svg": "lobby/ui_lobby_class_icon_medium.svg",
+      "png": "lobby/ui_lobby_class_icon_medium@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "tintable": true,
+      "note": "Monochrome glyph, runtime label required. Seven category icons distinguish silhouettes."
+    },
+    {
+      "id": "ui_lobby_class_icon_light",
+      "svg": "lobby/ui_lobby_class_icon_light.svg",
+      "png": "lobby/ui_lobby_class_icon_light@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "tintable": true,
+      "note": "Monochrome glyph, runtime label required. Seven category icons distinguish silhouettes."
+    },
+    {
+      "id": "ui_lobby_class_icon_truck",
+      "svg": "lobby/ui_lobby_class_icon_truck.svg",
+      "png": "lobby/ui_lobby_class_icon_truck@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "tintable": true,
+      "note": "Monochrome glyph, runtime label required. Seven category icons distinguish silhouettes."
+    },
+    {
+      "id": "ui_lobby_class_icon_offroad",
+      "svg": "lobby/ui_lobby_class_icon_offroad.svg",
+      "png": "lobby/ui_lobby_class_icon_offroad@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "tintable": true,
+      "note": "Monochrome glyph, runtime label required. Seven category icons distinguish silhouettes."
+    },
+    {
+      "id": "ui_lobby_class_icon_sport",
+      "svg": "lobby/ui_lobby_class_icon_sport.svg",
+      "png": "lobby/ui_lobby_class_icon_sport@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "tintable": true,
+      "note": "Monochrome glyph, runtime label required. Seven category icons distinguish silhouettes."
+    },
+    {
+      "id": "ui_lobby_class_icon_moto",
+      "svg": "lobby/ui_lobby_class_icon_moto.svg",
+      "png": "lobby/ui_lobby_class_icon_moto@2x.png",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "pixelSize": [
+        96,
+        96
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "tintable": true,
+      "note": "Monochrome glyph, runtime label required. Seven category icons distinguish silhouettes."
+    },
+    {
+      "id": "ui_lobby_stat_track_normal",
+      "svg": "lobby/ui_lobby_stat_track_normal.svg",
+      "png": "lobby/ui_lobby_stat_track_normal@2x.png",
+      "logicalSize": [
+        220,
+        16
+      ],
+      "pixelSize": [
+        440,
+        32
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "fillRect1x": [
+        22,
+        5,
+        176,
+        6
+      ],
+      "nineSlice": {
+        "insets1x": [
+          7,
+          26,
+          7,
+          26
+        ],
+        "insets2x": [
+          14,
+          52,
+          14,
+          52
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          53,
+          15
+        ]
+      }
+    },
+    {
+      "id": "ui_lobby_stat_fill_normal",
+      "svg": "lobby/ui_lobby_stat_fill_normal.svg",
+      "png": "lobby/ui_lobby_stat_fill_normal@2x.png",
+      "logicalSize": [
+        220,
+        16
+      ],
+      "pixelSize": [
+        440,
+        32
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "fillRect1x": [
+        22,
+        5,
+        176,
+        6
+      ],
+      "progress": "clip x = 22 + 176 * clamp(value / max,0,1); do not squash full image",
+      "nineSlice": {
+        "insets1x": [
+          7,
+          26,
+          7,
+          26
+        ],
+        "insets2x": [
+          14,
+          52,
+          14,
+          52
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          53,
+          15
+        ]
+      }
+    },
+    {
+      "id": "ui_lobby_stat_icon_speed",
+      "svg": "lobby/ui_lobby_stat_icon_speed.svg",
+      "png": "lobby/ui_lobby_stat_icon_speed@2x.png",
+      "logicalSize": [
+        32,
+        32
+      ],
+      "pixelSize": [
+        64,
+        64
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "runtimeLabelRequired": true
+    },
+    {
+      "id": "ui_lobby_stat_icon_acceleration",
+      "svg": "lobby/ui_lobby_stat_icon_acceleration.svg",
+      "png": "lobby/ui_lobby_stat_icon_acceleration@2x.png",
+      "logicalSize": [
+        32,
+        32
+      ],
+      "pixelSize": [
+        64,
+        64
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "runtimeLabelRequired": true
+    },
+    {
+      "id": "ui_lobby_stat_icon_handling",
+      "svg": "lobby/ui_lobby_stat_icon_handling.svg",
+      "png": "lobby/ui_lobby_stat_icon_handling@2x.png",
+      "logicalSize": [
+        32,
+        32
+      ],
+      "pixelSize": [
+        64,
+        64
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "runtimeLabelRequired": true
+    },
+    {
+      "id": "ui_lobby_stat_icon_weight",
+      "svg": "lobby/ui_lobby_stat_icon_weight.svg",
+      "png": "lobby/ui_lobby_stat_icon_weight@2x.png",
+      "logicalSize": [
+        32,
+        32
+      ],
+      "pixelSize": [
+        64,
+        64
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "runtimeLabelRequired": true
+    },
+    {
+      "id": "ui_lobby_trait_normal",
+      "svg": "lobby/ui_lobby_trait_normal.svg",
+      "png": "lobby/ui_lobby_trait_normal@2x.png",
+      "logicalSize": [
+        120,
+        28
+      ],
+      "pixelSize": [
+        240,
+        56
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        24,
+        7,
+        72,
+        14
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          13,
+          26,
+          13,
+          26
+        ],
+        "insets2x": [
+          26,
+          52,
+          26,
+          52
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          53,
+          27
+        ]
+      },
+      "note": "Runtime short descriptor; no performance values baked."
+    },
+    {
+      "id": "ui_common_panel_main_normal",
+      "svg": "common/ui_common_panel_main_normal.svg",
+      "png": "common/ui_common_panel_main_normal@2x.png",
+      "logicalSize": [
+        320,
+        240
+      ],
+      "pixelSize": [
+        640,
+        480
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "contentRect1x": [
+        48,
+        42,
+        224,
+        156
+      ],
+      "nineSlice": {
+        "insets1x": [
+          48,
+          54,
+          48,
+          54
+        ],
+        "insets2x": [
+          96,
+          108,
+          96,
+          108
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "both axes",
+        "minimumSize1x": [
+          109,
+          97
+        ]
+      },
+      "textColor": "#F4EFDF"
+    },
+    {
+      "id": "ui_common_panel_light_normal",
+      "svg": "common/ui_common_panel_light_normal.svg",
+      "png": "common/ui_common_panel_light_normal@2x.png",
+      "logicalSize": [
+        320,
+        240
+      ],
+      "pixelSize": [
+        640,
+        480
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "contentRect1x": [
+        48,
+        42,
+        224,
+        156
+      ],
+      "nineSlice": {
+        "insets1x": [
+          48,
+          54,
+          48,
+          54
+        ],
+        "insets2x": [
+          96,
+          108,
+          96,
+          108
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "both axes",
+        "minimumSize1x": [
+          109,
+          97
+        ]
+      },
+      "textColor": "#1F2E3A"
+    },
+    {
+      "id": "ui_common_keycap_normal",
+      "svg": "common/ui_common_keycap_normal.svg",
+      "png": "common/ui_common_keycap_normal@2x.png",
+      "logicalSize": [
+        40,
+        40
+      ],
+      "pixelSize": [
+        80,
+        80
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        11,
+        11,
+        18,
+        18
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          19,
+          16,
+          19,
+          16
+        ],
+        "insets2x": [
+          38,
+          32,
+          38,
+          32
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          33,
+          39
+        ]
+      },
+      "note": "W A S D E R and Space are runtime text. Space label uses expanded 88x40 nine-slice."
+    },
+    {
+      "id": "ui_common_key_arrow_up",
+      "svg": "common/ui_common_key_arrow_up.svg",
+      "png": "common/ui_common_key_arrow_up@2x.png",
+      "logicalSize": [
+        40,
+        40
+      ],
+      "pixelSize": [
+        80,
+        80
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "alignment": "overlay keycap at same canvas"
+    },
+    {
+      "id": "ui_common_key_arrow_right",
+      "svg": "common/ui_common_key_arrow_right.svg",
+      "png": "common/ui_common_key_arrow_right@2x.png",
+      "logicalSize": [
+        40,
+        40
+      ],
+      "pixelSize": [
+        80,
+        80
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "alignment": "overlay keycap at same canvas"
+    },
+    {
+      "id": "ui_common_key_arrow_down",
+      "svg": "common/ui_common_key_arrow_down.svg",
+      "png": "common/ui_common_key_arrow_down@2x.png",
+      "logicalSize": [
+        40,
+        40
+      ],
+      "pixelSize": [
+        80,
+        80
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "alignment": "overlay keycap at same canvas"
+    },
+    {
+      "id": "ui_common_key_arrow_left",
+      "svg": "common/ui_common_key_arrow_left.svg",
+      "png": "common/ui_common_key_arrow_left@2x.png",
+      "logicalSize": [
+        40,
+        40
+      ],
+      "pixelSize": [
+        80,
+        80
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "alignment": "overlay keycap at same canvas"
+    },
+    {
+      "id": "ui_results_row_normal",
+      "svg": "results/ui_results_row_normal.svg",
+      "png": "results/ui_results_row_normal@2x.png",
+      "logicalSize": [
+        640,
+        64
+      ],
+      "pixelSize": [
+        1280,
+        128
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "contentRect1x": [
+        76,
+        17,
+        488,
+        28
+      ],
+      "textColor": "#F4EFDF",
+      "nineSlice": {
+        "insets1x": [
+          30,
+          76,
+          30,
+          76
+        ],
+        "insets2x": [
+          60,
+          152,
+          60,
+          152
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          153,
+          61
+        ]
+      },
+      "note": "Priority self > top3 > normal. Still show medal/rank if self is top3."
+    },
+    {
+      "id": "ui_results_row_self",
+      "svg": "results/ui_results_row_self.svg",
+      "png": "results/ui_results_row_self@2x.png",
+      "logicalSize": [
+        640,
+        64
+      ],
+      "pixelSize": [
+        1280,
+        128
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "contentRect1x": [
+        76,
+        17,
+        488,
+        28
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          30,
+          76,
+          30,
+          76
+        ],
+        "insets2x": [
+          60,
+          152,
+          60,
+          152
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          153,
+          61
+        ]
+      },
+      "note": "Priority self > top3 > normal. Still show medal/rank if self is top3."
+    },
+    {
+      "id": "ui_results_row_top3",
+      "svg": "results/ui_results_row_top3.svg",
+      "png": "results/ui_results_row_top3@2x.png",
+      "logicalSize": [
+        640,
+        64
+      ],
+      "pixelSize": [
+        1280,
+        128
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "contentRect1x": [
+        76,
+        17,
+        488,
+        28
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          30,
+          76,
+          30,
+          76
+        ],
+        "insets2x": [
+          60,
+          152,
+          60,
+          152
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          153,
+          61
+        ]
+      },
+      "note": "Priority self > top3 > normal. Still show medal/rank if self is top3."
+    },
+    {
+      "id": "ui_results_trophy_normal",
+      "svg": "results/ui_results_trophy_normal.svg",
+      "png": "results/ui_results_trophy_normal@2x.png",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "pixelSize": [
+        192,
+        192
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "uniformScaleOnly": true,
+      "semanticColorFixed": true
+    },
+    {
+      "id": "ui_results_score_tag_gain",
+      "svg": "results/ui_results_score_tag_gain.svg",
+      "png": "results/ui_results_score_tag_gain@2x.png",
+      "logicalSize": [
+        96,
+        32
+      ],
+      "pixelSize": [
+        192,
+        64
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        23,
+        9,
+        50,
+        15
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          15,
+          25,
+          15,
+          25
+        ],
+        "insets2x": [
+          30,
+          50,
+          30,
+          50
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          51,
+          31
+        ]
+      },
+      "note": "Signed points runtime; neutral also used for zero/negative. Do not imply unsupported score rules."
+    },
+    {
+      "id": "ui_results_score_tag_neutral",
+      "svg": "results/ui_results_score_tag_neutral.svg",
+      "png": "results/ui_results_score_tag_neutral@2x.png",
+      "logicalSize": [
+        96,
+        32
+      ],
+      "pixelSize": [
+        192,
+        64
+      ],
+      "textBaked": false,
+      "padding": "8% or more",
+      "textRect1x": [
+        23,
+        9,
+        50,
+        15
+      ],
+      "textColor": "#1F2E3A",
+      "nineSlice": {
+        "insets1x": [
+          15,
+          25,
+          15,
+          25
+        ],
+        "insets2x": [
+          30,
+          50,
+          30,
+          50
+        ],
+        "order": "top,right,bottom,left",
+        "stretch": "horizontal",
+        "minimumSize1x": [
+          51,
+          31
+        ]
+      },
+      "note": "Signed points runtime; neutral also used for zero/negative. Do not imply unsupported score rules."
+    }
+  ],
+  "reused": [
+    {
+      "id": "ui_hud_rank_badge_gold",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "textRect1x": [
+        21,
+        16,
+        22,
+        25
+      ],
+      "svg": "reused/ui_hud_rank_badge_gold.svg",
+      "svgSha256": "31157de89783b0340d3235fd477e2f6e445358bfd35c3b4c1d508d8cf652c027",
+      "png": "reused/ui_hud_rank_badge_gold@2x.png",
+      "pngSha256": "4e00d446cef2308bda57596313627ef844552b58d7ccec08397b4575b73058d6"
+    },
+    {
+      "id": "ui_hud_rank_badge_silver",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "textRect1x": [
+        21,
+        16,
+        22,
+        25
+      ],
+      "svg": "reused/ui_hud_rank_badge_silver.svg",
+      "svgSha256": "a8719e659b2b9f93a6505337410218135946e45cb9ae395ca351f9d0f1a909a7",
+      "png": "reused/ui_hud_rank_badge_silver@2x.png",
+      "pngSha256": "2bf825112baaf8de7e17010a9d6a280dcb172578bebd3bef9c9cdb0e9e46fd88"
+    },
+    {
+      "id": "ui_hud_rank_badge_bronze",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "textRect1x": [
+        21,
+        16,
+        22,
+        25
+      ],
+      "svg": "reused/ui_hud_rank_badge_bronze.svg",
+      "svgSha256": "a7b40969861259f89e9046ecc3175fab7e7be324f785dc2c942a4fb2b9c92ef6",
+      "png": "reused/ui_hud_rank_badge_bronze@2x.png",
+      "pngSha256": "ac2daf7c4db3722839306dec1b94dbe8ba3248d307287093b3da753df6ce8cb5"
+    },
+    {
+      "id": "ui_system_primary_button_normal",
+      "logicalSize": [
+        200,
+        64
+      ],
+      "nineSlice": {
+        "insets1x": {
+          "top": 28,
+          "right": 40,
+          "bottom": 28,
+          "left": 40
+        },
+        "insets2x": {
+          "top": 56,
+          "right": 80,
+          "bottom": 56,
+          "left": 80
+        },
+        "stretch": "horizontal only; keep original logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 81
+      },
+      "textRect1x": [
+        44,
+        21,
+        112,
+        23
+      ],
+      "svg": "reused/ui_system_primary_button_normal.svg",
+      "svgSha256": "ad71c3fc5aab9deebfda974a6b9d96e5371319b17e63ca68cdd3af8b0173bd7b",
+      "png": "reused/ui_system_primary_button_normal@2x.png",
+      "pngSha256": "27ee0bd5784d88460d362e20c7b73f68d7bb4dd5b76f4b58ba819999c3e09084"
+    },
+    {
+      "id": "ui_system_primary_button_hover",
+      "logicalSize": [
+        200,
+        64
+      ],
+      "nineSlice": {
+        "insets1x": {
+          "top": 28,
+          "right": 40,
+          "bottom": 28,
+          "left": 40
+        },
+        "insets2x": {
+          "top": 56,
+          "right": 80,
+          "bottom": 56,
+          "left": 80
+        },
+        "stretch": "horizontal only; keep original logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 81
+      },
+      "textRect1x": [
+        44,
+        21,
+        112,
+        23
+      ],
+      "svg": "reused/ui_system_primary_button_hover.svg",
+      "svgSha256": "dd0eee30d3f155b88b962dc35541515bc1765c7fbdf0eda6c8c58c29c85b1b89",
+      "png": "reused/ui_system_primary_button_hover@2x.png",
+      "pngSha256": "05683a2b034f8f30f9085733ff85d8a3c850ee044225b1a8fdc104cd61f02245"
+    },
+    {
+      "id": "ui_system_primary_button_pressed",
+      "logicalSize": [
+        200,
+        64
+      ],
+      "nineSlice": {
+        "insets1x": {
+          "top": 28,
+          "right": 40,
+          "bottom": 28,
+          "left": 40
+        },
+        "insets2x": {
+          "top": 56,
+          "right": 80,
+          "bottom": 56,
+          "left": 80
+        },
+        "stretch": "horizontal only; keep original logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 81
+      },
+      "textRect1x": [
+        44,
+        23,
+        112,
+        23
+      ],
+      "svg": "reused/ui_system_primary_button_pressed.svg",
+      "svgSha256": "49b3a3246810885d975dab08ede1fb64efda3e77c4707efb73548ec926ef9fe8",
+      "png": "reused/ui_system_primary_button_pressed@2x.png",
+      "pngSha256": "0291caaf4aacd89cc61aac4c2913d7fcd7329c810af5108f37873fe5eaf07225"
+    },
+    {
+      "id": "ui_system_primary_button_disabled",
+      "logicalSize": [
+        200,
+        64
+      ],
+      "nineSlice": {
+        "insets1x": {
+          "top": 28,
+          "right": 40,
+          "bottom": 28,
+          "left": 40
+        },
+        "insets2x": {
+          "top": 56,
+          "right": 80,
+          "bottom": 56,
+          "left": 80
+        },
+        "stretch": "horizontal only; keep original logical height",
+        "center": "stretch",
+        "minimumLogicalWidth": 81
+      },
+      "textRect1x": [
+        44,
+        21,
+        112,
+        23
+      ],
+      "svg": "reused/ui_system_primary_button_disabled.svg",
+      "svgSha256": "a32e13655affaaae515e9fa63483edb751cc5af8276064fa1febcd7528be6db7",
+      "png": "reused/ui_system_primary_button_disabled@2x.png",
+      "pngSha256": "1154b7009fe1ecf6b1c6c3a5295241cb9e99bbbc55b1e4fee490a59043525de6"
+    }
+  ],
+  "scope": [
+    "lobby vehicle selection",
+    "track introduction panel and keycaps",
+    "mode switch",
+    "race/session results"
+  ],
+  "runtime": {
+    "selection": "card normal/selected/occupied + separate normal/hover/pressed/disabled pointer layer",
+    "mode": "choice idle/selected backgrounds each with four pointer states; runtime labels distinguish item/time race",
+    "categories": "7 template categories kept as UI assets; no category assigned to actual vehicles without game config",
+    "images": "thumbnails generated by game from models; all 11 thumbnails rendered from supplied GLBs with visually verified front-facing orientation; no concept images",
+    "points": "server-provided results; no score math baked",
+    "text": "runtime localized text; no shipped font files",
+    "fonts": "preview uses OS font stack only; production should supply approved open-source Chinese/Latin font"
+  },
+  "status": {
+    "integratedIntoGame": false,
+    "fiveRealBackgroundQA": false,
+    "originalItemIconsChanged": false
+  },
+  "pending": [
+    "settings switches/sliders/dropdowns and close button",
+    "touch controls",
+    "reconnect/loading/recovery screens",
+    "real game screenshot/camera/mobile testing"
+  ],
+  "fleet": {
+    "count": 11,
+    "vehicles": [
+      {
+        "previewId": "cloud",
+        "displayName": "云朵敞篷车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Cloud_Toy_Car_30k_Tri_1105064848_texture.glb",
+        "sha256": "75eedd5f07622b98815388b63452a134572ebb0842f911afae12b95b4b41b1a0",
+        "thumbnail": "preview/references/cloud.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "前侧米黄色头灯、后侧红灯；座椅在方向盘后方",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "shark",
+        "displayName": "鲨鱼竞速车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_shark_kart_symmetric__1105064956_texture.glb",
+        "sha256": "85861fa1457cb15b8a5996a7b9703ff4150922d858ab134faa232b120007f3e4",
+        "thumbnail": "preview/references/shark.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "前侧鲨鱼嘴与头灯，尾鳍位于后方",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "toaster",
+        "displayName": "吐司机小车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Toast_Toy_Car_30k_Tri_1105064935_texture.glb",
+        "sha256": "a9af8fef8fe620bc263dfbccae7c490e722eab1e528a15cf5f93e300b8ed84f2",
+        "thumbnail": "preview/references/toaster.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "前侧两枚浅色头灯，吐司座椅靠背在方向盘后方",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "rhino",
+        "displayName": "犀牛越野车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Rhino_Toy_Car_30k_Tri_1105064948_texture.glb",
+        "sha256": "2d4a3c4449057e42408fa81aee87cc615c63f1ec77bbdb0d5bb9518587e13b04",
+        "thumbnail": "preview/references/rhino.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "犀牛角与两枚头灯在前侧，耳朵与座椅靠背在后侧",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "mushroom",
+        "displayName": "蘑菇越野车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Mushroom_Toy_Car_30k__1105064940_texture.glb",
+        "sha256": "7a752d4f08c75a90abb621fe409115c64ec4abebb12d824d41ca5e67bda0d3e9",
+        "thumbnail": "preview/references/mushroom.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "浅色头灯在前，座椅靠背在方向盘后方",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "stereo",
+        "displayName": "音浪派对车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Stereo_Kart_TriView_4_1104031829_texture.glb",
+        "sha256": "875599321463ee856abf568fc37580aec2bc5a1e3a8e66b3116fb7f82934968e",
+        "thumbnail": "preview/references/stereo.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "圆润低车头在前，喇叭开口朝后；前视看到喇叭外壳背面",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "ship",
+        "displayName": "潜艇车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Submarine_Kart_HighDe_1104031817_texture.glb",
+        "sha256": "364e88cf5551d49be0645cc56f05ef9af15718636440797bce2b38380eb1d806",
+        "thumbnail": "preview/references/ship.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "大圆舷窗在车头，尾部两枚鱼鳍在后",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "train",
+        "displayName": "发条小火车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Train_Toy_Car_45k_Tri_1104031834_texture.glb",
+        "sha256": "e6668375f8fe0a6e25b5eefb211ce0f0e1a0e634bb04b2838bd45bbcbb44655d",
+        "thumbnail": "preview/references/train.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "锅炉圆端和烟囱在前，发条钥匙在尾部",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "cauldron",
+        "displayName": "魔法坩埚车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Cauldron_Kart_45k_Tri_1104054100_texture.glb",
+        "sha256": "4e05aef63a1c115305ecd71a6286d29c61cd6e10a1dd9bf99c9bcb2d95c4db4a",
+        "thumbnail": "preview/references/cauldron.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "方向盘在前、座椅靠背在后，烟雾与挂杯位于后半部",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "bus",
+        "displayName": "多层巴士",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Triple_Decker_Bus_MV__1104054114_texture.glb",
+        "sha256": "6d633d9ea13cbf97f077157ac1aa0f84799766d9a1c88774ddef3955a3dd523d",
+        "thumbnail": "preview/references/bus.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "顶部小方向盘在座椅前方；以座舱朝向为准，不凭底部双向灯猜测",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      },
+      {
+        "previewId": "carpet",
+        "displayName": "飞毯赛车",
+        "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Magic_Carpet_Kart_45k_1104054054_texture.glb",
+        "sha256": "7266abe179f2eff321dda019ea6131423a8416d66b585059b25e9febd0e2ce2f",
+        "thumbnail": "preview/references/carpet.png",
+        "thumbnailKind": "model-render",
+        "yawDegrees": 180,
+        "orientationEvidence": "方向盘在前、粉色座椅靠背在后；流苏端为后方",
+        "cameraRelative": [
+          1.8,
+          2.6,
+          1.6
+        ],
+        "projection": "orthographic",
+        "elevationDegrees": 26.837787558336057,
+        "longestProjectedExtentFraction": 0.8,
+        "bottomBaselineFraction": 0.88,
+        "renderSize": [
+          768,
+          768
+        ],
+        "gameVehicleId": null,
+        "category": null,
+        "stats": null,
+        "sourceUnmodified": true
+      }
+    ],
+    "excluded": [
+      "大邮轮车",
+      "岩块越野车",
+      "弹簧怪兽皮卡",
+      "小火箭摩托"
+    ],
+    "note": "All thumbnails rendered from supplied GLB models. Front direction visually audited per model. Originals unmodified. User identified these as in-game fleet; registry not queried."
+  },
+  "references": [
+    {
+      "file": "preview/references/cloud.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Cloud_Toy_Car_30k_Tri_1105064848_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/shark.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_shark_kart_symmetric__1105064956_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/toaster.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Toast_Toy_Car_30k_Tri_1105064935_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/rhino.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Rhino_Toy_Car_30k_Tri_1105064948_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/mushroom.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Mushroom_Toy_Car_30k__1105064940_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/stereo.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Stereo_Kart_TriView_4_1104031829_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/ship.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Submarine_Kart_HighDe_1104031817_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/train.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Train_Toy_Car_45k_Tri_1104031834_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/cauldron.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Cauldron_Kart_45k_Tri_1104054100_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/bus.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Triple_Decker_Bus_MV__1104054114_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    },
+    {
+      "file": "preview/references/carpet.png",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Magic_Carpet_Kart_45k_1104054054_texture.glb",
+      "kind": "model-render",
+      "use": "UI preview; exact source recorded; original models not modified"
+    }
+  ]
+}

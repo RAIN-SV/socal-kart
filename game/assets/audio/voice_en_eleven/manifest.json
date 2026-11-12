@@ -1,0 +1,75 @@
+{
+ "en": {
+  "start": [
+   "start_0.mp3",
+   "start_1.mp3",
+   "start_2.mp3"
+  ],
+  "lead": [
+   "lead_0.mp3",
+   "lead_1.mp3",
+   "lead_2.mp3"
+  ],
+  "overtake": [
+   "overtake_0.mp3",
+   "overtake_1.mp3",
+   "overtake_2.mp3"
+  ],
+  "drop": [
+   "drop_0.mp3",
+   "drop_1.mp3"
+  ],
+  "hit": [
+   "hit_0.mp3",
+   "hit_1.mp3"
+  ],
+  "hit_you": [
+   "hit_you_0.mp3",
+   "hit_you_1.mp3"
+  ],
+  "final": [
+   "final_0.mp3",
+   "final_1.mp3"
+  ],
+  "dive": [
+   "dive_0.mp3",
+   "dive_1.mp3"
+  ],
+  "air": [
+   "air_0.mp3",
+   "air_1.mp3"
+  ],
+  "rail": [
+   "rail_0.mp3",
+   "rail_1.mp3"
+  ],
+  "purple": [
+   "purple_0.mp3",
+   "purple_1.mp3"
+  ],
+  "win": [
+   "win_0.mp3",
+   "win_1.mp3"
+  ],
+  "win_you": [
+   "win_you_0.mp3",
+   "win_you_1.mp3"
+  ],
+  "close": [
+   "close_0.mp3",
+   "close_1.mp3"
+  ],
+  "rival": [
+   "rival_0.mp3"
+  ],
+  "revenge": [
+   "revenge_0.mp3"
+  ],
+  "item": [
+   "item_0.mp3"
+  ],
+  "wish": [
+   "wish_0.mp3"
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{ "file": "scout.glb", "rig": true, "headScale": 2.0, "fallback": "driver.glb", "neckFrac": 0.212, "note": "R5c: the full standing Sprout Scout, auto-rigged at load by the engine (engine/client/autorig.js, no Meshy rigging, no manual work), posed seated with hands on the wheel, head bone x1.75. driver.glb = the old static bust (fallback)." }

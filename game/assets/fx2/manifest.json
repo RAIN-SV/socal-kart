@@ -1,0 +1,272 @@
+{
+  "version": "2.0",
+  "date": "2026-11-05",
+  "status": "new visual package with local interactive demo; not integrated into live game",
+  "assets": [
+    {
+      "id": "boost_plume_mask",
+      "file": "textures/boost_plume_mask.png",
+      "size": [
+        512,
+        512
+      ],
+      "wholeImageUV": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "atlas": false,
+      "frameCount": 1,
+      "visibleBoundsAlpha64Px": [
+        175,
+        106,
+        335,
+        419
+      ],
+      "visibleBoundsTopLeftNormalized": [
+        0.341796875,
+        0.20703125,
+        0.654296875,
+        0.818359375
+      ],
+      "dataUse": "full RGBA map; alpha channel is transparency; do not treat RGB as alphaMap",
+      "defaultBlend": "normal alpha",
+      "runtimeTint": true
+    },
+    {
+      "id": "ink_screen_single",
+      "file": "textures/ink_screen_single.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "wholeImageUV": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "atlas": false,
+      "frameCount": 1,
+      "visibleBoundsAlpha64Px": [
+        38,
+        249,
+        984,
+        827
+      ],
+      "visibleBoundsTopLeftNormalized": [
+        0.037109375,
+        0.2431640625,
+        0.9609375,
+        0.8076171875
+      ],
+      "dataUse": "full RGBA map; alpha channel is transparency; do not treat RGB as alphaMap",
+      "defaultBlend": "normal alpha",
+      "runtimeTint": false
+    },
+    {
+      "id": "impact_burst_mask",
+      "file": "textures/impact_burst_mask.png",
+      "size": [
+        512,
+        512
+      ],
+      "wholeImageUV": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "atlas": false,
+      "frameCount": 1,
+      "visibleBoundsAlpha64Px": [
+        115,
+        102,
+        397,
+        409
+      ],
+      "visibleBoundsTopLeftNormalized": [
+        0.224609375,
+        0.19921875,
+        0.775390625,
+        0.798828125
+      ],
+      "dataUse": "full RGBA map; alpha channel is transparency; do not treat RGB as alphaMap",
+      "defaultBlend": "normal alpha",
+      "runtimeTint": true
+    },
+    {
+      "id": "puff_mask",
+      "file": "textures/puff_mask.png",
+      "size": [
+        512,
+        512
+      ],
+      "wholeImageUV": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "atlas": false,
+      "frameCount": 1,
+      "visibleBoundsAlpha64Px": [
+        86,
+        110,
+        418,
+        426
+      ],
+      "visibleBoundsTopLeftNormalized": [
+        0.16796875,
+        0.21484375,
+        0.81640625,
+        0.83203125
+      ],
+      "dataUse": "full RGBA map; alpha channel is transparency; do not treat RGB as alphaMap",
+      "defaultBlend": "normal alpha",
+      "runtimeTint": true
+    }
+  ],
+  "coordinates": {
+    "image": "top-left origin; x right, y down",
+    "localVehicle": "adapter must supply normalized WORLD forward/up and WORLD rear anchor; no assumption about GLB local front axis",
+    "dimensions": "L=vehicle body length excluding VFX; W=body width excluding VFX",
+    "plume": "root image normalized [0.5,0.235], tail [0.5,0.81]; tail must align with -worldForward",
+    "ink": "viewport normalized center [0.5,0.47], visible bbox width cap 0.58W and height cap 0.48H; contain not cover"
+  },
+  "lifetimes": {
+    "gameplayDurations": "existing authoritative item state; do not override with demo durations",
+    "boostAttackMs": 80,
+    "boostReleaseMs": 140,
+    "inkEnterMs": 100,
+    "inkExitMs": 350,
+    "hitMs": 180,
+    "explosionMs": 550,
+    "ghostTransitionMs": 450
+  },
+  "rules": {
+    "inkSingletonPerLocalView": true,
+    "plumeSingletonPerVehicle": true,
+    "sameEventIdDedup": true,
+    "noAtlasCycling": true,
+    "noHudIconsInWorldVfx": true,
+    "clearOnRaceDisposeOrViewTargetChange": true
+  },
+  "effects": [
+    {
+      "id": "boost",
+      "textures": [
+        "boost_plume_mask"
+      ],
+      "space": "world",
+      "anchor": "vehicle rear exhaust",
+      "instancesPerVehicle": 1,
+      "renderPlanesPerInstance": 2,
+      "continuous": "while boost state is active",
+      "tint": "#35D6EC",
+      "visibleLengthRatioL": [
+        0.35,
+        0.55
+      ],
+      "visibleWidthRatioW": [
+        0.12,
+        0.18
+      ],
+      "tailDirection": "-worldForward",
+      "replace": "v1 cyan flame and speed slash"
+    },
+    {
+      "id": "dash",
+      "textures": [
+        "boost_plume_mask"
+      ],
+      "space": "world",
+      "anchor": "same rear anchor",
+      "instancesPerVehicle": 1,
+      "priorityOver": "boost",
+      "tint": "#FFB13B",
+      "visibleLengthRatioL": [
+        0.5,
+        0.7
+      ],
+      "visibleWidthRatioW": [
+        0.14,
+        0.2
+      ],
+      "continuous": "while dash state is active",
+      "replace": "v1 orange flame and vortex"
+    },
+    {
+      "id": "ink",
+      "textures": [
+        "ink_screen_single"
+      ],
+      "space": "local screen below HUD",
+      "instancesPerLocalView": 1,
+      "opacity": 1,
+      "repeatPolicy": "refresh authoritative expiry; do not add another node",
+      "duration": "authoritative end timestamp",
+      "rotateDegrees": 0,
+      "replace": "ALL four v1 ink variants"
+    },
+    {
+      "id": "hit",
+      "textures": [
+        "impact_burst_mask"
+      ],
+      "space": "world",
+      "anchor": "hit point on victim vehicle",
+      "instancesPerImpact": 1,
+      "lifetimeMs": 180,
+      "visibleSizeRatioW": [
+        0.25,
+        0.45
+      ],
+      "tint": "#FFE193"
+    },
+    {
+      "id": "explosion",
+      "textures": [
+        "impact_burst_mask",
+        "puff_mask"
+      ],
+      "space": "world",
+      "anchor": "bomb explosion point",
+      "maxBurst": 1,
+      "maxPuffs": 3,
+      "maxProceduralRings": 1,
+      "visualLifetimeMs": 550,
+      "blastRadius": "must use gameplay radius; no collision inferred from VFX"
+    },
+    {
+      "id": "shield",
+      "textures": [],
+      "implementation": "one low-poly sphere/ellipsoid enclosing car; translucent rim material, not flat shield sprite",
+      "activeLifetime": "authoritative shield state",
+      "break": "one short procedural ring, then dispose"
+    },
+    {
+      "id": "giant",
+      "textures": [],
+      "implementation": "authoritative vehicle scale + one optional golden procedural ring at start",
+      "gameplay": "no size/duration/collision override"
+    },
+    {
+      "id": "ghost",
+      "textures": [
+        "puff_mask"
+      ],
+      "space": "world",
+      "maxPuffsPerTransition": 2,
+      "implementation": "vehicle visibility/material controlled by gameplay; puff only at entering/exiting",
+      "visualLifetimeMs": 450
+    },
+    {
+      "id": "thunder",
+      "textures": [],
+      "implementation": "one procedural thick zigzag bolt per confirmed victim, 120ms; optional single ground ring",
+      "gameplay": "spin/shrink from game logic; no repeated full-screen flash"
+    }
+  ]
+}

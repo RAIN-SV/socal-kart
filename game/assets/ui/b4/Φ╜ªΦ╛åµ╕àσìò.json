@@ -1,0 +1,309 @@
+{
+  "count": 11,
+  "vehicles": [
+    {
+      "previewId": "cloud",
+      "displayName": "云朵敞篷车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Cloud_Toy_Car_30k_Tri_1105064848_texture.glb",
+      "sha256": "75eedd5f07622b98815388b63452a134572ebb0842f911afae12b95b4b41b1a0",
+      "thumbnail": "preview/references/cloud.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "前侧米黄色头灯、后侧红灯；座椅在方向盘后方",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "shark",
+      "displayName": "鲨鱼竞速车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_shark_kart_symmetric__1105064956_texture.glb",
+      "sha256": "85861fa1457cb15b8a5996a7b9703ff4150922d858ab134faa232b120007f3e4",
+      "thumbnail": "preview/references/shark.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "前侧鲨鱼嘴与头灯，尾鳍位于后方",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "toaster",
+      "displayName": "吐司机小车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Toast_Toy_Car_30k_Tri_1105064935_texture.glb",
+      "sha256": "a9af8fef8fe620bc263dfbccae7c490e722eab1e528a15cf5f93e300b8ed84f2",
+      "thumbnail": "preview/references/toaster.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "前侧两枚浅色头灯，吐司座椅靠背在方向盘后方",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "rhino",
+      "displayName": "犀牛越野车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Rhino_Toy_Car_30k_Tri_1105064948_texture.glb",
+      "sha256": "2d4a3c4449057e42408fa81aee87cc615c63f1ec77bbdb0d5bb9518587e13b04",
+      "thumbnail": "preview/references/rhino.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "犀牛角与两枚头灯在前侧，耳朵与座椅靠背在后侧",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "mushroom",
+      "displayName": "蘑菇越野车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/未命名文件夹/Meshy_AI_Mushroom_Toy_Car_30k__1105064940_texture.glb",
+      "sha256": "7a752d4f08c75a90abb621fe409115c64ec4abebb12d824d41ca5e67bda0d3e9",
+      "thumbnail": "preview/references/mushroom.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "浅色头灯在前，座椅靠背在方向盘后方",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "stereo",
+      "displayName": "音浪派对车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Stereo_Kart_TriView_4_1104031829_texture.glb",
+      "sha256": "875599321463ee856abf568fc37580aec2bc5a1e3a8e66b3116fb7f82934968e",
+      "thumbnail": "preview/references/stereo.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "圆润低车头在前，喇叭开口朝后；前视看到喇叭外壳背面",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "ship",
+      "displayName": "潜艇车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Submarine_Kart_HighDe_1104031817_texture.glb",
+      "sha256": "364e88cf5551d49be0645cc56f05ef9af15718636440797bce2b38380eb1d806",
+      "thumbnail": "preview/references/ship.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "大圆舷窗在车头，尾部两枚鱼鳍在后",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "train",
+      "displayName": "发条小火车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Train_Toy_Car_45k_Tri_1104031834_texture.glb",
+      "sha256": "e6668375f8fe0a6e25b5eefb211ce0f0e1a0e634bb04b2838bd45bbcbb44655d",
+      "thumbnail": "preview/references/train.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "锅炉圆端和烟囱在前，发条钥匙在尾部",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "cauldron",
+      "displayName": "魔法坩埚车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Cauldron_Kart_45k_Tri_1104054100_texture.glb",
+      "sha256": "4e05aef63a1c115305ecd71a6286d29c61cd6e10a1dd9bf99c9bcb2d95c4db4a",
+      "thumbnail": "preview/references/cauldron.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "方向盘在前、座椅靠背在后，烟雾与挂杯位于后半部",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "bus",
+      "displayName": "多层巴士",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Triple_Decker_Bus_MV__1104054114_texture.glb",
+      "sha256": "6d633d9ea13cbf97f077157ac1aa0f84799766d9a1c88774ddef3955a3dd523d",
+      "thumbnail": "preview/references/bus.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "顶部小方向盘在座椅前方；以座舱朝向为准，不凭底部双向灯猜测",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    },
+    {
+      "previewId": "carpet",
+      "displayName": "飞毯赛车",
+      "source": "/Users/huichaoyue/Downloads/沙滩赛车/车辆资产/模型/Meshy_AI_Magic_Carpet_Kart_45k_1104054054_texture.glb",
+      "sha256": "7266abe179f2eff321dda019ea6131423a8416d66b585059b25e9febd0e2ce2f",
+      "thumbnail": "preview/references/carpet.png",
+      "thumbnailKind": "model-render",
+      "yawDegrees": 180,
+      "orientationEvidence": "方向盘在前、粉色座椅靠背在后；流苏端为后方",
+      "cameraRelative": [
+        1.8,
+        2.6,
+        1.6
+      ],
+      "projection": "orthographic",
+      "elevationDegrees": 26.837787558336057,
+      "longestProjectedExtentFraction": 0.8,
+      "bottomBaselineFraction": 0.88,
+      "renderSize": [
+        768,
+        768
+      ],
+      "gameVehicleId": null,
+      "category": null,
+      "stats": null,
+      "sourceUnmodified": true
+    }
+  ],
+  "excluded": [
+    "大邮轮车",
+    "岩块越野车",
+    "弹簧怪兽皮卡",
+    "小火箭摩托"
+  ],
+  "note": "All thumbnails rendered from supplied GLB models. Front direction visually audited per model. Originals unmodified. User identified these as in-game fleet; registry not queried."
+}

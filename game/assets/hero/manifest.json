@@ -1,0 +1,73 @@
+{
+  "file": "hero.glb",
+  "triangles": 30271,
+  "vertices": 26513,
+  "bbox": {
+    "min": [
+      -0.9518,
+      -0.2984,
+      -0.5093
+    ],
+    "max": [
+      0.9508,
+      0.2985,
+      0.5083
+    ]
+  },
+  "size": [
+    1.9026,
+    0.5969,
+    1.0176
+  ],
+  "height": 0.5969,
+  "up": "y",
+  "textures": [
+    {
+      "name": "texture_0",
+      "width": 2048,
+      "height": 2048,
+      "mime": "image/webp"
+    },
+    {
+      "name": "texture_0_metallic_roughness",
+      "width": 2048,
+      "height": 2048,
+      "mime": "image/webp"
+    }
+  ],
+  "parts": [
+    {
+      "name": "part_00",
+      "triangles": 30271,
+      "vertices": 26513,
+      "bbox": {
+        "min": [
+          -0.9518,
+          -0.2984,
+          -0.5093
+        ],
+        "max": [
+          0.9508,
+          0.2985,
+          0.5083
+        ]
+      },
+      "center": [
+        -0.0005,
+        0.0001,
+        -0.0005
+      ],
+      "size": [
+        1.9026,
+        0.5969,
+        1.0176
+      ],
+      "hints": [
+        "largest part (probably the body/chassis)"
+      ]
+    }
+  ],
+  "yaw": 1.5707963267948966,
+  "kind": "vehicle",
+  "name": "Shark"
+}

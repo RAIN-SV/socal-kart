@@ -1,0 +1,10 @@
+{
+  "name": "socal-kart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SoCal Kart (南加州卡丁车) — a LAN multiplayer kart racer, standalone build",
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.18.0" }
+}

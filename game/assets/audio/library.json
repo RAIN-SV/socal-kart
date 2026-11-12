@@ -1,0 +1,649 @@
+{
+ "styles": {
+  "lowpoly": {
+   "ui_click": [
+    "sfx/ui_select.wav"
+   ],
+   "ui_confirm": [
+    "sfx/ui_confirm.wav"
+   ],
+   "ui_back": [
+    "sfx/ui_back.wav"
+   ],
+   "ui_error": [
+    "../../audio/lowpoly/ui_error_0.ogg",
+    "../../audio/lowpoly/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "../../audio/lowpoly/ui_toggle_0.ogg",
+    "../../audio/lowpoly/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "sfx/countdown_beep.wav"
+   ],
+   "timer_warning": [
+    "../../audio/lowpoly/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "../../audio/lowpoly/footstep_0.ogg",
+    "../../audio/lowpoly/footstep_1.ogg",
+    "../../audio/lowpoly/footstep_2.ogg"
+   ],
+   "jump": [
+    "sfx/spring.ogg"
+   ],
+   "land": [
+    "../../audio/lowpoly/land_0.ogg",
+    "../../audio/lowpoly/land_1.ogg"
+   ],
+   "pickup": [
+    "sfx/item_pickup.wav"
+   ],
+   "powerup": [
+    "sfx/item_ready.wav"
+   ],
+   "heal": [
+    "../../audio/lowpoly/heal_0.ogg",
+    "../../audio/lowpoly/heal_1.ogg"
+   ],
+   "coin": [
+    "sfx/drift_level.wav"
+   ],
+   "purchase": [
+    "../../audio/lowpoly/purchase_0.ogg",
+    "../../audio/lowpoly/purchase_1.ogg"
+   ],
+   "alarm": [
+    "../../audio/lowpoly/alarm_0.ogg",
+    "../../audio/lowpoly/alarm_1.ogg"
+   ],
+   "respawn": [
+    "../../audio/lowpoly/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "sfx/item_hit.wav"
+   ],
+   "checkpoint": [
+    "sfx/ui_select.wav"
+   ],
+   "lap": [
+    "sfx/lap.wav"
+   ],
+   "explosion": [
+    "sfx/crash.ogg"
+   ],
+   "explosion_big": [
+    "../../audio/lowpoly/explosion_big_0.ogg",
+    "../../audio/lowpoly/explosion_big_1.ogg"
+   ],
+   "hit": [
+    "sfx/bump.wav"
+   ],
+   "hit_player": [
+    "sfx/item_hit.wav"
+   ],
+   "death": [
+    "../../audio/lowpoly/death_0.ogg"
+   ],
+   "shoot": [
+    "sfx/shoot.wav"
+   ],
+   "shoot_heavy": [
+    "../../audio/lowpoly/shoot_heavy_0.ogg",
+    "../../audio/lowpoly/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "../../audio/lowpoly/reload_0.ogg",
+    "../../audio/lowpoly/reload_1.ogg"
+   ],
+   "bump": [
+    "../../audio/lowpoly/bump_0.ogg",
+    "../../audio/lowpoly/bump_1.ogg",
+    "../../audio/lowpoly/bump_2.ogg"
+   ],
+   "place_block": [
+    "../../audio/lowpoly/place_block_0.ogg",
+    "../../audio/lowpoly/place_block_1.ogg",
+    "../../audio/lowpoly/place_block_2.ogg"
+   ],
+   "break_block": [
+    "../../audio/lowpoly/break_block_0.ogg",
+    "../../audio/lowpoly/break_block_1.ogg",
+    "../../audio/lowpoly/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "../../audio/lowpoly/break_stone_0.ogg",
+    "../../audio/lowpoly/break_stone_1.ogg",
+    "../../audio/lowpoly/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "sfx/trap.ogg"
+   ],
+   "kick": [
+    "../../audio/lowpoly/kick_0.ogg",
+    "../../audio/lowpoly/kick_1.ogg"
+   ],
+   "fuse": [
+    "../../audio/lowpoly/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "sfx/engine_loop.ogg"
+   ],
+   "drift": [
+    "sfx/drift_loop.ogg"
+   ],
+   "boost": [
+    "sfx/boost.ogg"
+   ],
+   "shield": [
+    "../../audio/lowpoly/shield_0.ogg"
+   ],
+   "bed_break": [
+    "../../audio/lowpoly/bed_break_0.ogg",
+    "../../audio/lowpoly/bed_break_1.ogg"
+   ],
+   "finish": [
+    "sfx/finish.wav"
+   ],
+   "countdown_go": [
+    "sfx/countdown_go.wav"
+   ],
+   "round_start": [
+    "../../audio/lowpoly/round_start_0.ogg"
+   ],
+   "win": [
+    "sfx/crowd_cheer.ogg"
+   ],
+   "lose": [
+    "../../audio/lowpoly/lose_0.ogg"
+   ],
+   "draw": [
+    "../../audio/lowpoly/draw_0.ogg"
+   ]
+  },
+  "toon": {
+   "ui_click": [
+    "sfx/ui_select.wav"
+   ],
+   "ui_confirm": [
+    "sfx/ui_confirm.wav"
+   ],
+   "ui_back": [
+    "sfx/ui_back.wav"
+   ],
+   "ui_error": [
+    "../../audio/toon/ui_error_0.ogg",
+    "../../audio/toon/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "../../audio/toon/ui_toggle_0.ogg",
+    "../../audio/toon/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "sfx/countdown_beep.wav"
+   ],
+   "timer_warning": [
+    "../../audio/toon/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "../../audio/toon/footstep_0.ogg",
+    "../../audio/toon/footstep_1.ogg",
+    "../../audio/toon/footstep_2.ogg"
+   ],
+   "jump": [
+    "sfx/spring.ogg"
+   ],
+   "land": [
+    "../../audio/toon/land_0.ogg",
+    "../../audio/toon/land_1.ogg"
+   ],
+   "pickup": [
+    "sfx/item_pickup.wav"
+   ],
+   "powerup": [
+    "sfx/item_ready.wav"
+   ],
+   "heal": [
+    "../../audio/toon/heal_0.ogg",
+    "../../audio/toon/heal_1.ogg"
+   ],
+   "coin": [
+    "sfx/drift_level.wav"
+   ],
+   "purchase": [
+    "../../audio/toon/purchase_0.ogg",
+    "../../audio/toon/purchase_1.ogg"
+   ],
+   "alarm": [
+    "../../audio/toon/alarm_0.ogg",
+    "../../audio/toon/alarm_1.ogg"
+   ],
+   "respawn": [
+    "../../audio/toon/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "sfx/item_hit.wav"
+   ],
+   "checkpoint": [
+    "sfx/ui_select.wav"
+   ],
+   "lap": [
+    "sfx/lap.wav"
+   ],
+   "explosion": [
+    "sfx/crash.ogg"
+   ],
+   "explosion_big": [
+    "../../audio/toon/explosion_big_0.ogg",
+    "../../audio/toon/explosion_big_1.ogg"
+   ],
+   "hit": [
+    "sfx/bump.wav"
+   ],
+   "hit_player": [
+    "sfx/item_hit.wav"
+   ],
+   "death": [
+    "../../audio/toon/death_0.ogg",
+    "../../audio/toon/death_1.ogg"
+   ],
+   "shoot": [
+    "sfx/shoot.wav"
+   ],
+   "shoot_heavy": [
+    "../../audio/toon/shoot_heavy_0.ogg",
+    "../../audio/toon/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "../../audio/toon/reload_0.ogg",
+    "../../audio/toon/reload_1.ogg"
+   ],
+   "bump": [
+    "../../audio/toon/bump_0.ogg",
+    "../../audio/toon/bump_1.ogg",
+    "../../audio/toon/bump_2.ogg"
+   ],
+   "place_block": [
+    "../../audio/toon/place_block_0.ogg",
+    "../../audio/toon/place_block_1.ogg",
+    "../../audio/toon/place_block_2.ogg"
+   ],
+   "break_block": [
+    "../../audio/toon/break_block_0.ogg",
+    "../../audio/toon/break_block_1.ogg",
+    "../../audio/toon/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "../../audio/toon/break_stone_0.ogg",
+    "../../audio/toon/break_stone_1.ogg",
+    "../../audio/toon/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "sfx/trap.ogg"
+   ],
+   "kick": [
+    "../../audio/toon/kick_0.ogg",
+    "../../audio/toon/kick_1.ogg"
+   ],
+   "fuse": [
+    "../../audio/toon/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "sfx/engine_loop.ogg"
+   ],
+   "drift": [
+    "sfx/drift_loop.ogg"
+   ],
+   "boost": [
+    "sfx/boost.ogg"
+   ],
+   "shield": [
+    "../../audio/toon/shield_0.ogg"
+   ],
+   "bed_break": [
+    "../../audio/toon/bed_break_0.ogg",
+    "../../audio/toon/bed_break_1.ogg"
+   ],
+   "finish": [
+    "sfx/finish.wav"
+   ],
+   "countdown_go": [
+    "sfx/countdown_go.wav"
+   ],
+   "round_start": [
+    "../../audio/toon/round_start_0.ogg"
+   ],
+   "win": [
+    "sfx/crowd_cheer.ogg"
+   ],
+   "lose": [
+    "../../audio/toon/lose_0.ogg"
+   ],
+   "draw": [
+    "../../audio/toon/draw_0.ogg"
+   ]
+  },
+  "pbr": {
+   "ui_click": [
+    "sfx/ui_select.wav"
+   ],
+   "ui_confirm": [
+    "sfx/ui_confirm.wav"
+   ],
+   "ui_back": [
+    "sfx/ui_back.wav"
+   ],
+   "ui_error": [
+    "../../audio/pbr/ui_error_0.ogg",
+    "../../audio/pbr/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "../../audio/pbr/ui_toggle_0.ogg",
+    "../../audio/pbr/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "sfx/countdown_beep.wav"
+   ],
+   "timer_warning": [
+    "../../audio/pbr/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "../../audio/pbr/footstep_0.ogg",
+    "../../audio/pbr/footstep_1.ogg",
+    "../../audio/pbr/footstep_2.ogg"
+   ],
+   "jump": [
+    "sfx/spring.ogg"
+   ],
+   "land": [
+    "../../audio/pbr/land_0.ogg",
+    "../../audio/pbr/land_1.ogg"
+   ],
+   "pickup": [
+    "sfx/item_pickup.wav"
+   ],
+   "powerup": [
+    "sfx/item_ready.wav"
+   ],
+   "heal": [
+    "../../audio/pbr/heal_0.ogg",
+    "../../audio/pbr/heal_1.ogg"
+   ],
+   "coin": [
+    "sfx/drift_level.wav"
+   ],
+   "purchase": [
+    "../../audio/pbr/purchase_0.ogg",
+    "../../audio/pbr/purchase_1.ogg"
+   ],
+   "alarm": [
+    "../../audio/pbr/alarm_0.ogg",
+    "../../audio/pbr/alarm_1.ogg"
+   ],
+   "respawn": [
+    "../../audio/pbr/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "sfx/item_hit.wav"
+   ],
+   "checkpoint": [
+    "sfx/ui_select.wav"
+   ],
+   "lap": [
+    "sfx/lap.wav"
+   ],
+   "explosion": [
+    "sfx/crash.ogg"
+   ],
+   "explosion_big": [
+    "../../audio/pbr/explosion_big_0.ogg",
+    "../../audio/pbr/explosion_big_1.ogg"
+   ],
+   "hit": [
+    "sfx/bump.wav"
+   ],
+   "hit_player": [
+    "sfx/item_hit.wav"
+   ],
+   "death": [
+    "../../audio/pbr/death_0.ogg"
+   ],
+   "shoot": [
+    "sfx/shoot.wav"
+   ],
+   "shoot_heavy": [
+    "../../audio/pbr/shoot_heavy_0.ogg",
+    "../../audio/pbr/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "../../audio/pbr/reload_0.ogg",
+    "../../audio/pbr/reload_1.ogg"
+   ],
+   "bump": [
+    "../../audio/pbr/bump_0.ogg",
+    "../../audio/pbr/bump_1.ogg",
+    "../../audio/pbr/bump_2.ogg"
+   ],
+   "place_block": [
+    "../../audio/pbr/place_block_0.ogg",
+    "../../audio/pbr/place_block_1.ogg",
+    "../../audio/pbr/place_block_2.ogg"
+   ],
+   "break_block": [
+    "../../audio/pbr/break_block_0.ogg",
+    "../../audio/pbr/break_block_1.ogg",
+    "../../audio/pbr/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "../../audio/pbr/break_stone_0.ogg",
+    "../../audio/pbr/break_stone_1.ogg",
+    "../../audio/pbr/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "sfx/trap.ogg"
+   ],
+   "kick": [
+    "../../audio/pbr/kick_0.ogg",
+    "../../audio/pbr/kick_1.ogg"
+   ],
+   "fuse": [
+    "../../audio/pbr/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "sfx/engine_loop.ogg"
+   ],
+   "drift": [
+    "sfx/drift_loop.ogg"
+   ],
+   "boost": [
+    "sfx/boost.ogg"
+   ],
+   "shield": [
+    "../../audio/pbr/shield_0.ogg"
+   ],
+   "bed_break": [
+    "../../audio/pbr/bed_break_0.ogg",
+    "../../audio/pbr/bed_break_1.ogg"
+   ],
+   "finish": [
+    "sfx/finish.wav"
+   ],
+   "countdown_go": [
+    "sfx/countdown_go.wav"
+   ],
+   "round_start": [
+    "../../audio/pbr/round_start_0.ogg"
+   ],
+   "win": [
+    "sfx/crowd_cheer.ogg"
+   ],
+   "lose": [
+    "../../audio/pbr/lose_0.ogg"
+   ],
+   "draw": [
+    "../../audio/pbr/draw_0.ogg"
+   ]
+  },
+  "voxel": {
+   "ui_click": [
+    "sfx/ui_select.wav"
+   ],
+   "ui_confirm": [
+    "sfx/ui_confirm.wav"
+   ],
+   "ui_back": [
+    "sfx/ui_back.wav"
+   ],
+   "ui_error": [
+    "../../audio/voxel/ui_error_0.ogg",
+    "../../audio/voxel/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "../../audio/voxel/ui_toggle_0.ogg",
+    "../../audio/voxel/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "sfx/countdown_beep.wav"
+   ],
+   "timer_warning": [
+    "../../audio/voxel/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "../../audio/voxel/footstep_0.ogg",
+    "../../audio/voxel/footstep_1.ogg",
+    "../../audio/voxel/footstep_2.ogg"
+   ],
+   "jump": [
+    "sfx/spring.ogg"
+   ],
+   "land": [
+    "../../audio/voxel/land_0.ogg",
+    "../../audio/voxel/land_1.ogg"
+   ],
+   "pickup": [
+    "sfx/item_pickup.wav"
+   ],
+   "powerup": [
+    "sfx/item_ready.wav"
+   ],
+   "heal": [
+    "../../audio/voxel/heal_0.ogg",
+    "../../audio/voxel/heal_1.ogg"
+   ],
+   "coin": [
+    "sfx/drift_level.wav"
+   ],
+   "purchase": [
+    "../../audio/voxel/purchase_0.ogg",
+    "../../audio/voxel/purchase_1.ogg"
+   ],
+   "alarm": [
+    "../../audio/voxel/alarm_0.ogg",
+    "../../audio/voxel/alarm_1.ogg"
+   ],
+   "respawn": [
+    "../../audio/voxel/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "sfx/item_hit.wav"
+   ],
+   "checkpoint": [
+    "sfx/ui_select.wav"
+   ],
+   "lap": [
+    "sfx/lap.wav"
+   ],
+   "explosion": [
+    "sfx/crash.ogg"
+   ],
+   "explosion_big": [
+    "../../audio/voxel/explosion_big_0.ogg"
+   ],
+   "hit": [
+    "sfx/bump.wav"
+   ],
+   "hit_player": [
+    "sfx/item_hit.wav"
+   ],
+   "death": [
+    "../../audio/voxel/death_0.ogg",
+    "../../audio/voxel/death_1.ogg"
+   ],
+   "shoot": [
+    "sfx/shoot.wav"
+   ],
+   "shoot_heavy": [
+    "../../audio/voxel/shoot_heavy_0.ogg",
+    "../../audio/voxel/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "../../audio/voxel/reload_0.ogg",
+    "../../audio/voxel/reload_1.ogg"
+   ],
+   "bump": [
+    "../../audio/voxel/bump_0.ogg",
+    "../../audio/voxel/bump_1.ogg",
+    "../../audio/voxel/bump_2.ogg"
+   ],
+   "place_block": [
+    "../../audio/voxel/place_block_0.ogg",
+    "../../audio/voxel/place_block_1.ogg",
+    "../../audio/voxel/place_block_2.ogg"
+   ],
+   "break_block": [
+    "../../audio/voxel/break_block_0.ogg",
+    "../../audio/voxel/break_block_1.ogg",
+    "../../audio/voxel/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "../../audio/voxel/break_stone_0.ogg",
+    "../../audio/voxel/break_stone_1.ogg",
+    "../../audio/voxel/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "sfx/trap.ogg"
+   ],
+   "kick": [
+    "../../audio/voxel/kick_0.ogg",
+    "../../audio/voxel/kick_1.ogg"
+   ],
+   "fuse": [
+    "../../audio/voxel/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "sfx/engine_loop.ogg"
+   ],
+   "drift": [
+    "sfx/drift_loop.ogg"
+   ],
+   "boost": [
+    "sfx/boost.ogg"
+   ],
+   "shield": [
+    "../../audio/voxel/shield_0.ogg"
+   ],
+   "bed_break": [
+    "../../audio/voxel/bed_break_0.ogg",
+    "../../audio/voxel/bed_break_1.ogg"
+   ],
+   "finish": [
+    "sfx/finish.wav"
+   ],
+   "countdown_go": [
+    "sfx/countdown_go.wav"
+   ],
+   "round_start": [
+    "../../audio/voxel/round_start_0.ogg"
+   ],
+   "win": [
+    "sfx/crowd_cheer.ogg"
+   ],
+   "lose": [
+    "../../audio/voxel/lose_0.ogg"
+   ],
+   "draw": [
+    "../../audio/voxel/draw_0.ogg"
+   ]
+  }
+ }
+}

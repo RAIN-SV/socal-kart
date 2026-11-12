@@ -1,0 +1,782 @@
+{
+ "styles": {
+  "lowpoly": {
+   "ui_click": [
+    "lowpoly/ui_click_0.ogg",
+    "lowpoly/ui_click_1.ogg",
+    "lowpoly/ui_click_2.ogg"
+   ],
+   "ui_confirm": [
+    "lowpoly/ui_confirm_0.ogg",
+    "lowpoly/ui_confirm_1.ogg"
+   ],
+   "ui_back": [
+    "lowpoly/ui_back_0.ogg",
+    "lowpoly/ui_back_1.ogg"
+   ],
+   "ui_error": [
+    "lowpoly/ui_error_0.ogg",
+    "lowpoly/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "lowpoly/ui_toggle_0.ogg",
+    "lowpoly/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "lowpoly/countdown_tick_0.ogg"
+   ],
+   "timer_warning": [
+    "lowpoly/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "lowpoly/footstep_0.ogg",
+    "lowpoly/footstep_1.ogg",
+    "lowpoly/footstep_2.ogg"
+   ],
+   "jump": [
+    "lowpoly/jump_0.ogg",
+    "lowpoly/jump_1.ogg"
+   ],
+   "land": [
+    "lowpoly/land_0.ogg",
+    "lowpoly/land_1.ogg"
+   ],
+   "pickup": [
+    "lowpoly/pickup_0.ogg",
+    "lowpoly/pickup_1.ogg",
+    "lowpoly/pickup_2.ogg"
+   ],
+   "powerup": [
+    "lowpoly/powerup_0.ogg",
+    "lowpoly/powerup_1.ogg"
+   ],
+   "heal": [
+    "lowpoly/heal_0.ogg",
+    "lowpoly/heal_1.ogg"
+   ],
+   "coin": [
+    "lowpoly/coin_0.ogg",
+    "lowpoly/coin_1.ogg",
+    "lowpoly/coin_2.ogg"
+   ],
+   "purchase": [
+    "lowpoly/purchase_0.ogg",
+    "lowpoly/purchase_1.ogg"
+   ],
+   "alarm": [
+    "lowpoly/alarm_0.ogg",
+    "lowpoly/alarm_1.ogg"
+   ],
+   "respawn": [
+    "lowpoly/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "lowpoly/kill_confirm_0.ogg",
+    "lowpoly/kill_confirm_1.ogg"
+   ],
+   "checkpoint": [
+    "lowpoly/checkpoint_0.ogg",
+    "lowpoly/checkpoint_1.ogg"
+   ],
+   "lap": [
+    "lowpoly/lap_0.ogg",
+    "lowpoly/lap_1.ogg"
+   ],
+   "explosion": [
+    "lowpoly/explosion_0.ogg",
+    "lowpoly/explosion_1.ogg",
+    "lowpoly/explosion_2.ogg"
+   ],
+   "explosion_big": [
+    "lowpoly/explosion_big_0.ogg",
+    "lowpoly/explosion_big_1.ogg"
+   ],
+   "hit": [
+    "lowpoly/hit_0.ogg",
+    "lowpoly/hit_1.ogg",
+    "lowpoly/hit_2.ogg"
+   ],
+   "hit_player": [
+    "lowpoly/hit_player_0.ogg",
+    "lowpoly/hit_player_1.ogg",
+    "lowpoly/hit_player_2.ogg"
+   ],
+   "death": [
+    "lowpoly/death_0.ogg"
+   ],
+   "shoot": [
+    "lowpoly/shoot_0.ogg",
+    "lowpoly/shoot_1.ogg",
+    "lowpoly/shoot_2.ogg"
+   ],
+   "shoot_heavy": [
+    "lowpoly/shoot_heavy_0.ogg",
+    "lowpoly/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "lowpoly/reload_0.ogg",
+    "lowpoly/reload_1.ogg"
+   ],
+   "bump": [
+    "lowpoly/bump_0.ogg",
+    "lowpoly/bump_1.ogg",
+    "lowpoly/bump_2.ogg"
+   ],
+   "place_block": [
+    "lowpoly/place_block_0.ogg",
+    "lowpoly/place_block_1.ogg",
+    "lowpoly/place_block_2.ogg"
+   ],
+   "break_block": [
+    "lowpoly/break_block_0.ogg",
+    "lowpoly/break_block_1.ogg",
+    "lowpoly/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "lowpoly/break_stone_0.ogg",
+    "lowpoly/break_stone_1.ogg",
+    "lowpoly/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "lowpoly/bomb_place_0.ogg",
+    "lowpoly/bomb_place_1.ogg"
+   ],
+   "kick": [
+    "lowpoly/kick_0.ogg",
+    "lowpoly/kick_1.ogg"
+   ],
+   "fuse": [
+    "lowpoly/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "lowpoly/engine_loop_0.ogg"
+   ],
+   "drift": [
+    "lowpoly/drift_0.ogg"
+   ],
+   "boost": [
+    "lowpoly/boost_0.ogg"
+   ],
+   "shield": [
+    "lowpoly/shield_0.ogg"
+   ],
+   "bed_break": [
+    "lowpoly/bed_break_0.ogg",
+    "lowpoly/bed_break_1.ogg"
+   ],
+   "finish": [
+    "lowpoly/finish_0.ogg"
+   ],
+   "countdown_go": [
+    "lowpoly/countdown_go_0.ogg"
+   ],
+   "round_start": [
+    "lowpoly/round_start_0.ogg"
+   ],
+   "win": [
+    "lowpoly/win_0.ogg"
+   ],
+   "lose": [
+    "lowpoly/lose_0.ogg"
+   ],
+   "draw": [
+    "lowpoly/draw_0.ogg"
+   ]
+  },
+  "toon": {
+   "ui_click": [
+    "toon/ui_click_0.ogg",
+    "toon/ui_click_1.ogg",
+    "toon/ui_click_2.ogg"
+   ],
+   "ui_confirm": [
+    "toon/ui_confirm_0.ogg",
+    "toon/ui_confirm_1.ogg"
+   ],
+   "ui_back": [
+    "toon/ui_back_0.ogg",
+    "toon/ui_back_1.ogg"
+   ],
+   "ui_error": [
+    "toon/ui_error_0.ogg",
+    "toon/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "toon/ui_toggle_0.ogg",
+    "toon/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "toon/countdown_tick_0.ogg"
+   ],
+   "timer_warning": [
+    "toon/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "toon/footstep_0.ogg",
+    "toon/footstep_1.ogg",
+    "toon/footstep_2.ogg"
+   ],
+   "jump": [
+    "toon/jump_0.ogg",
+    "toon/jump_1.ogg"
+   ],
+   "land": [
+    "toon/land_0.ogg",
+    "toon/land_1.ogg"
+   ],
+   "pickup": [
+    "toon/pickup_0.ogg",
+    "toon/pickup_1.ogg",
+    "toon/pickup_2.ogg"
+   ],
+   "powerup": [
+    "toon/powerup_0.ogg",
+    "toon/powerup_1.ogg"
+   ],
+   "heal": [
+    "toon/heal_0.ogg",
+    "toon/heal_1.ogg"
+   ],
+   "coin": [
+    "toon/coin_0.ogg",
+    "toon/coin_1.ogg",
+    "toon/coin_2.ogg"
+   ],
+   "purchase": [
+    "toon/purchase_0.ogg",
+    "toon/purchase_1.ogg"
+   ],
+   "alarm": [
+    "toon/alarm_0.ogg",
+    "toon/alarm_1.ogg"
+   ],
+   "respawn": [
+    "toon/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "toon/kill_confirm_0.ogg",
+    "toon/kill_confirm_1.ogg"
+   ],
+   "checkpoint": [
+    "toon/checkpoint_0.ogg",
+    "toon/checkpoint_1.ogg"
+   ],
+   "lap": [
+    "toon/lap_0.ogg",
+    "toon/lap_1.ogg"
+   ],
+   "explosion": [
+    "toon/explosion_0.ogg",
+    "toon/explosion_1.ogg",
+    "toon/explosion_2.ogg"
+   ],
+   "explosion_big": [
+    "toon/explosion_big_0.ogg",
+    "toon/explosion_big_1.ogg"
+   ],
+   "hit": [
+    "toon/hit_0.ogg",
+    "toon/hit_1.ogg",
+    "toon/hit_2.ogg"
+   ],
+   "hit_player": [
+    "toon/hit_player_0.ogg",
+    "toon/hit_player_1.ogg"
+   ],
+   "death": [
+    "toon/death_0.ogg",
+    "toon/death_1.ogg"
+   ],
+   "shoot": [
+    "toon/shoot_0.ogg",
+    "toon/shoot_1.ogg",
+    "toon/shoot_2.ogg"
+   ],
+   "shoot_heavy": [
+    "toon/shoot_heavy_0.ogg",
+    "toon/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "toon/reload_0.ogg",
+    "toon/reload_1.ogg"
+   ],
+   "bump": [
+    "toon/bump_0.ogg",
+    "toon/bump_1.ogg",
+    "toon/bump_2.ogg"
+   ],
+   "place_block": [
+    "toon/place_block_0.ogg",
+    "toon/place_block_1.ogg",
+    "toon/place_block_2.ogg"
+   ],
+   "break_block": [
+    "toon/break_block_0.ogg",
+    "toon/break_block_1.ogg",
+    "toon/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "toon/break_stone_0.ogg",
+    "toon/break_stone_1.ogg",
+    "toon/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "toon/bomb_place_0.ogg",
+    "toon/bomb_place_1.ogg"
+   ],
+   "kick": [
+    "toon/kick_0.ogg",
+    "toon/kick_1.ogg"
+   ],
+   "fuse": [
+    "toon/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "toon/engine_loop_0.ogg"
+   ],
+   "drift": [
+    "toon/drift_0.ogg"
+   ],
+   "boost": [
+    "toon/boost_0.ogg"
+   ],
+   "shield": [
+    "toon/shield_0.ogg"
+   ],
+   "bed_break": [
+    "toon/bed_break_0.ogg",
+    "toon/bed_break_1.ogg"
+   ],
+   "finish": [
+    "toon/finish_0.ogg"
+   ],
+   "countdown_go": [
+    "toon/countdown_go_0.ogg"
+   ],
+   "round_start": [
+    "toon/round_start_0.ogg"
+   ],
+   "win": [
+    "toon/win_0.ogg"
+   ],
+   "lose": [
+    "toon/lose_0.ogg"
+   ],
+   "draw": [
+    "toon/draw_0.ogg"
+   ]
+  },
+  "pbr": {
+   "ui_click": [
+    "pbr/ui_click_0.ogg",
+    "pbr/ui_click_1.ogg",
+    "pbr/ui_click_2.ogg"
+   ],
+   "ui_confirm": [
+    "pbr/ui_confirm_0.ogg",
+    "pbr/ui_confirm_1.ogg"
+   ],
+   "ui_back": [
+    "pbr/ui_back_0.ogg",
+    "pbr/ui_back_1.ogg"
+   ],
+   "ui_error": [
+    "pbr/ui_error_0.ogg",
+    "pbr/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "pbr/ui_toggle_0.ogg",
+    "pbr/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "pbr/countdown_tick_0.ogg"
+   ],
+   "timer_warning": [
+    "pbr/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "pbr/footstep_0.ogg",
+    "pbr/footstep_1.ogg",
+    "pbr/footstep_2.ogg"
+   ],
+   "jump": [
+    "pbr/jump_0.ogg",
+    "pbr/jump_1.ogg"
+   ],
+   "land": [
+    "pbr/land_0.ogg",
+    "pbr/land_1.ogg"
+   ],
+   "pickup": [
+    "pbr/pickup_0.ogg",
+    "pbr/pickup_1.ogg",
+    "pbr/pickup_2.ogg"
+   ],
+   "powerup": [
+    "pbr/powerup_0.ogg",
+    "pbr/powerup_1.ogg"
+   ],
+   "heal": [
+    "pbr/heal_0.ogg",
+    "pbr/heal_1.ogg"
+   ],
+   "coin": [
+    "pbr/coin_0.ogg",
+    "pbr/coin_1.ogg",
+    "pbr/coin_2.ogg"
+   ],
+   "purchase": [
+    "pbr/purchase_0.ogg",
+    "pbr/purchase_1.ogg"
+   ],
+   "alarm": [
+    "pbr/alarm_0.ogg",
+    "pbr/alarm_1.ogg"
+   ],
+   "respawn": [
+    "pbr/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "pbr/kill_confirm_0.ogg",
+    "pbr/kill_confirm_1.ogg"
+   ],
+   "checkpoint": [
+    "pbr/checkpoint_0.ogg",
+    "pbr/checkpoint_1.ogg"
+   ],
+   "lap": [
+    "pbr/lap_0.ogg",
+    "pbr/lap_1.ogg"
+   ],
+   "explosion": [
+    "pbr/explosion_0.ogg",
+    "pbr/explosion_1.ogg",
+    "pbr/explosion_2.ogg"
+   ],
+   "explosion_big": [
+    "pbr/explosion_big_0.ogg",
+    "pbr/explosion_big_1.ogg"
+   ],
+   "hit": [
+    "pbr/hit_0.ogg",
+    "pbr/hit_1.ogg",
+    "pbr/hit_2.ogg"
+   ],
+   "hit_player": [
+    "pbr/hit_player_0.ogg",
+    "pbr/hit_player_1.ogg",
+    "pbr/hit_player_2.ogg"
+   ],
+   "death": [
+    "pbr/death_0.ogg"
+   ],
+   "shoot": [
+    "pbr/shoot_0.ogg",
+    "pbr/shoot_1.ogg",
+    "pbr/shoot_2.ogg"
+   ],
+   "shoot_heavy": [
+    "pbr/shoot_heavy_0.ogg",
+    "pbr/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "pbr/reload_0.ogg",
+    "pbr/reload_1.ogg"
+   ],
+   "bump": [
+    "pbr/bump_0.ogg",
+    "pbr/bump_1.ogg",
+    "pbr/bump_2.ogg"
+   ],
+   "place_block": [
+    "pbr/place_block_0.ogg",
+    "pbr/place_block_1.ogg",
+    "pbr/place_block_2.ogg"
+   ],
+   "break_block": [
+    "pbr/break_block_0.ogg",
+    "pbr/break_block_1.ogg",
+    "pbr/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "pbr/break_stone_0.ogg",
+    "pbr/break_stone_1.ogg",
+    "pbr/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "pbr/bomb_place_0.ogg",
+    "pbr/bomb_place_1.ogg"
+   ],
+   "kick": [
+    "pbr/kick_0.ogg",
+    "pbr/kick_1.ogg"
+   ],
+   "fuse": [
+    "pbr/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "pbr/engine_loop_0.ogg"
+   ],
+   "drift": [
+    "pbr/drift_0.ogg"
+   ],
+   "boost": [
+    "pbr/boost_0.ogg"
+   ],
+   "shield": [
+    "pbr/shield_0.ogg"
+   ],
+   "bed_break": [
+    "pbr/bed_break_0.ogg",
+    "pbr/bed_break_1.ogg"
+   ],
+   "finish": [
+    "pbr/finish_0.ogg"
+   ],
+   "countdown_go": [
+    "pbr/countdown_go_0.ogg"
+   ],
+   "round_start": [
+    "pbr/round_start_0.ogg"
+   ],
+   "win": [
+    "pbr/win_0.ogg"
+   ],
+   "lose": [
+    "pbr/lose_0.ogg"
+   ],
+   "draw": [
+    "pbr/draw_0.ogg"
+   ]
+  },
+  "voxel": {
+   "ui_click": [
+    "voxel/ui_click_0.ogg",
+    "voxel/ui_click_1.ogg",
+    "voxel/ui_click_2.ogg"
+   ],
+   "ui_confirm": [
+    "voxel/ui_confirm_0.ogg",
+    "voxel/ui_confirm_1.ogg"
+   ],
+   "ui_back": [
+    "voxel/ui_back_0.ogg",
+    "voxel/ui_back_1.ogg"
+   ],
+   "ui_error": [
+    "voxel/ui_error_0.ogg",
+    "voxel/ui_error_1.ogg"
+   ],
+   "ui_toggle": [
+    "voxel/ui_toggle_0.ogg",
+    "voxel/ui_toggle_1.ogg"
+   ],
+   "countdown_tick": [
+    "voxel/countdown_tick_0.ogg"
+   ],
+   "timer_warning": [
+    "voxel/timer_warning_0.ogg"
+   ],
+   "footstep": [
+    "voxel/footstep_0.ogg",
+    "voxel/footstep_1.ogg",
+    "voxel/footstep_2.ogg"
+   ],
+   "jump": [
+    "voxel/jump_0.ogg",
+    "voxel/jump_1.ogg"
+   ],
+   "land": [
+    "voxel/land_0.ogg",
+    "voxel/land_1.ogg"
+   ],
+   "pickup": [
+    "voxel/pickup_0.ogg",
+    "voxel/pickup_1.ogg",
+    "voxel/pickup_2.ogg"
+   ],
+   "powerup": [
+    "voxel/powerup_0.ogg",
+    "voxel/powerup_1.ogg"
+   ],
+   "heal": [
+    "voxel/heal_0.ogg",
+    "voxel/heal_1.ogg"
+   ],
+   "coin": [
+    "voxel/coin_0.ogg",
+    "voxel/coin_1.ogg",
+    "voxel/coin_2.ogg"
+   ],
+   "purchase": [
+    "voxel/purchase_0.ogg",
+    "voxel/purchase_1.ogg"
+   ],
+   "alarm": [
+    "voxel/alarm_0.ogg",
+    "voxel/alarm_1.ogg"
+   ],
+   "respawn": [
+    "voxel/respawn_0.ogg"
+   ],
+   "kill_confirm": [
+    "voxel/kill_confirm_0.ogg",
+    "voxel/kill_confirm_1.ogg"
+   ],
+   "checkpoint": [
+    "voxel/checkpoint_0.ogg",
+    "voxel/checkpoint_1.ogg"
+   ],
+   "lap": [
+    "voxel/lap_0.ogg",
+    "voxel/lap_1.ogg"
+   ],
+   "explosion": [
+    "voxel/explosion_0.ogg",
+    "voxel/explosion_1.ogg",
+    "voxel/explosion_2.ogg"
+   ],
+   "explosion_big": [
+    "voxel/explosion_big_0.ogg"
+   ],
+   "hit": [
+    "voxel/hit_0.ogg",
+    "voxel/hit_1.ogg"
+   ],
+   "hit_player": [
+    "voxel/hit_player_0.ogg",
+    "voxel/hit_player_1.ogg"
+   ],
+   "death": [
+    "voxel/death_0.ogg",
+    "voxel/death_1.ogg"
+   ],
+   "shoot": [
+    "voxel/shoot_0.ogg",
+    "voxel/shoot_1.ogg",
+    "voxel/shoot_2.ogg"
+   ],
+   "shoot_heavy": [
+    "voxel/shoot_heavy_0.ogg",
+    "voxel/shoot_heavy_1.ogg"
+   ],
+   "reload": [
+    "voxel/reload_0.ogg",
+    "voxel/reload_1.ogg"
+   ],
+   "bump": [
+    "voxel/bump_0.ogg",
+    "voxel/bump_1.ogg",
+    "voxel/bump_2.ogg"
+   ],
+   "place_block": [
+    "voxel/place_block_0.ogg",
+    "voxel/place_block_1.ogg",
+    "voxel/place_block_2.ogg"
+   ],
+   "break_block": [
+    "voxel/break_block_0.ogg",
+    "voxel/break_block_1.ogg",
+    "voxel/break_block_2.ogg"
+   ],
+   "break_stone": [
+    "voxel/break_stone_0.ogg",
+    "voxel/break_stone_1.ogg",
+    "voxel/break_stone_2.ogg"
+   ],
+   "bomb_place": [
+    "voxel/bomb_place_0.ogg"
+   ],
+   "kick": [
+    "voxel/kick_0.ogg",
+    "voxel/kick_1.ogg"
+   ],
+   "fuse": [
+    "voxel/fuse_0.ogg"
+   ],
+   "engine_loop": [
+    "voxel/engine_loop_0.ogg"
+   ],
+   "drift": [
+    "voxel/drift_0.ogg"
+   ],
+   "boost": [
+    "voxel/boost_0.ogg"
+   ],
+   "shield": [
+    "voxel/shield_0.ogg"
+   ],
+   "bed_break": [
+    "voxel/bed_break_0.ogg",
+    "voxel/bed_break_1.ogg"
+   ],
+   "finish": [
+    "voxel/finish_0.ogg"
+   ],
+   "countdown_go": [
+    "voxel/countdown_go_0.ogg"
+   ],
+   "round_start": [
+    "voxel/round_start_0.ogg"
+   ],
+   "win": [
+    "voxel/win_0.ogg"
+   ],
+   "lose": [
+    "voxel/lose_0.ogg"
+   ],
+   "draw": [
+    "voxel/draw_0.ogg"
+   ]
+  }
+ },
+ "events": [
+  "alarm",
+  "bed_break",
+  "bomb_place",
+  "boost",
+  "break_block",
+  "break_stone",
+  "bump",
+  "checkpoint",
+  "coin",
+  "countdown_go",
+  "countdown_tick",
+  "death",
+  "draw",
+  "drift",
+  "engine_loop",
+  "explosion",
+  "explosion_big",
+  "finish",
+  "footstep",
+  "fuse",
+  "heal",
+  "hit",
+  "hit_player",
+  "jump",
+  "kick",
+  "kill_confirm",
+  "land",
+  "lap",
+  "lose",
+  "pickup",
+  "place_block",
+  "powerup",
+  "purchase",
+  "reload",
+  "respawn",
+  "round_start",
+  "shield",
+  "shoot",
+  "shoot_heavy",
+  "timer_warning",
+  "ui_back",
+  "ui_click",
+  "ui_confirm",
+  "ui_error",
+  "ui_toggle",
+  "win"
+ ],
+ "license": "Kenney.nl asset packs, CC0 1.0 (https://kenney.nl)"
+}
